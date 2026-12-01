@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Configure Odoo10 And Odoo11 For Development In Windows10</title>
+    <meta name="description" content="Configure Odoo10 and Odoo11(venv) in Windows10 for development. Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, configure, windows10, Tutorial, python, odoo10, odoo11, vishnu arukat, pycharm, virtual environment">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/configure-odoo10-and-odoo11-in-windows.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="Configure Odoo10 And Odoo11 For Development In Windows10">
+  <meta property="og:description" content="Configure Odoo10 and Odoo11(venv) in Windows10 for development. Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/configure-odoo10-and-odoo11-in-windows.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/config_odoo10.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/config_odoo10.png" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2017-12-14 00:00:00 +0100">
+                        <time datetime="2017-12-14T00:00:00+01:00" itemprop="datePublished">
+                            14 Dec 2017
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/configure-odoo10-and-odoo11-in-windows.html">
+                            Configure Odoo10 And Odoo11 For Development In Windows10
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <p>In this tutorial i will explain how to set up both Odoo10 and Odoo11 in Windows10 for development purpose. We will be configuring the Odoo10 in normal system environment where as Odoo11 will be in virtual environment, so that we can avoid any future glitches of having both python versions. You can configure both Odoo in conversely also ,or both in virtual environment. </p>
+                    <p>Like all tutorials i have divided whole configuration to 4 tiers so that everyone can easily understand.</p>
+
+                    <ul>
+                        <li><a href="#common">Setting Up Common Dependant Applications</a></li>
+                        <li><a href="#odoo10">Configuring Odoo10</a></li>
+                        <li><a href="#odoo11">Configuring Odoo11</a></li>
+                        <li><a href="#extra">Extra References</a></li>
+                    </ul>
+
+                    <h2 id="common_config"><a name="common">Setting Up Common Dependant Applications</a></h2>
+                    <p>There are few application that we needed for both version. In this phase we will be setting up <code class="highlighter-rouge">PostgreSQL</code>, <code class="highlighter-rouge">Node.Js</code>, <code class="highlighter-rouge">wkhtmltopdf</code> and <code class="highlighter-rouge">Git</code>.</p>
+                    <h3>Configuring Git In Windows</h3>
+                    <p>For installing git you can download the windows executable from <a href="https://git-scm.com/download/win">here</a>. Git can be used for downloading the Odoo code repository. So that we can be upto date with any changes. This will install the git bash which is similar as the linux shell. so you can use some linux commands also.</p>
+                    <h3>Configuring PostgreSQL</h3>
+                    <p>Odoo uses PostgreSQL as it's primary database, you can download it from their official <a href="https://www.postgresql.org/">site</a>. When installing be sure to remember the PostgreSQL root user password, superuser by default will be postgres. To access the <code class="highlighter-rouge">psql</code> interpreter, first you need to add the PostgreSQL bin directory to the windows system environment. Don't overwrite any variables that already in there. The default bin directory is <code class="highlighter-rouge">C:\Program Files\PostgreSQL\9.6\bin</code>.</p>
+                    <p>Then you can use any commands provided by psql interpreter in windows command prompt or in git bash. For more information on the psql commands you can check this <a href="https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546">cheat sheet</a>.If you can not execute psql commands, it may be because of this <a href="https://stackoverflow.com/questions/27714719/psql-more-is-not-recognized-error">error</a>.For odoo to create database, we need to create new role for the Odoo. It can be done as follows.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// PostgreSQL commands </span> </div>
+                            <div><span class="kr">psql -U postgres</span> <span class="c1">// entering the psql interpreter as postgres user</span> </div>
+                            <div><span class="kr">CREATE ROLE odoo WITH LOGIN NONSUPERUSER INHERIT CREATEDB NOCREATEROLE PASSWORD 'odoo';</span> <span class="c1">// role odoo with password odoo</span></div>
+                            <div><span class="kr">\du</span> <span class="c1">// check whether role is created</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h3>Configuring Node.Js</h3>
+                    <p>Node.Js is for installing the css preprocessor that is used to handle the Odoo css files. Node for windows can be download from <a href="https://nodejs.org/en/">here</a>. Node packages can be installed using the <code class="highlighter-rouge">npm</code>, which is the default packet manager for Node and comes in default. After installing it, you can type <code class="highlighter-rouge">node --version</code> in command prompt to verify it.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// node npm commands </span> </div>
+                            <div><span class="kr">npm install -g less</span> <span class="c1">// installing less</span> </div>
+                            <div><span class="kr">npm install -g less-plugin-clean-css</span> <span class="c1">// less css</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h3>Configuring wkhtmltopdf</h3>
+                    <p>In order to print pdf reports in Odoo we have to install the <code class="highlighter-rouge">wkhtmltopdf</code>. It can be found <a href="https://wkhtmltopdf.org/downloads.html">here</a>. Remember to download the <code class="highlighter-rouge">0.12.1</code> version because Odoo10 and Odoo11 is more compatible with that. After that add the bin folder to the system environment variables, so that it can be used by Odoo. Type <code class="highlighter-rouge">wkhtmltopdf --version</code> in command prompt to verify the installation.</p>
+
+                    <h2 id="odoo10_config"><a name="odoo10">Configuring Odoo10</a></h2>
+                    <p>After setting up the common applications, next we need to download the <code class="highlighter-rouge">python2.x</code> from <a href="https://www.python.org/downloads/">here</a>. Remember to download the 32 bit version, because python package support is more in 32 bit version. After installing the python, add the installed folder to system environment variables. The two paths you needed to add are <code class="highlighter-rouge">C:\Python27</code> and <code class="highlighter-rouge">C:\Python27\Scripts</code>, latter one is for enabling the use of <code class="highlighter-rouge">pip</code> in command prompt.</p>
+                    <p>Then clone the Odoo to the desired path using the following command. and install the python dependencies using the pip, dependency list can be found in the <code class="highlighter-rouge">requirements.txt</code> file inside the Odoo folder.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Cloning Odoo </span> </div>
+                            <div><span class="kr">git clone https://www.github.com/odoo/odoo --depth 1 --branch 10.0 --single-branch</span> <span class="c1">// Cloning Odoo</span> </div>
+                            <div><span class="kr">pip install -r requirements.txt</span> <span class="c1">// install the python dependencies</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>If any error occurs, you have to install the packages one by one. After installation go the cloned odoo directory which has the <code class="highlighter-rouge">odoo-bin</code> file. Use the command prompt or git bash to run the Odoo using the following CLI command.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Running Odoo10 </span> </div>
+                            <div><span class="kr">python odoo-bin -r odoo -w odoo</span> <span class="c1">// running Odoo with default config</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>In the command we have to specify the postgres <code class="highlighter-rouge">role</code> and <code class="highlighter-rouge">password</code>. So use the role <code class="highlighter-rouge">(-r odoo)</code> and password <code class="highlighter-rouge">(-w odoo)</code>  you provided.If you get any error on <code class="highlighter-rouge">win32service</code>. You can get the 32 bit version from <a href="https://sourceforge.net/projects/pywin32/">here</a>. If everyhting ok you can see the working Odoo in the default ip address <code class="highlighter-rouge">localhost:8069</code>. You can change the parameters of the CLI, for that please check my tutorial on <a href="https://vishnuarukat.github.io/articles/guide-for-odoo-cli-commands.html">that</a>. Also don't forget to allow exception for python in the windows firewall.</p>
+
+                    <h2 id="odoo11_config"><a name="odoo11">Configuring Odoo11</a></h2>
+                    <p>We will be installing Odoo11 in an virtual environment because Odoo11 uses python3.x, we have to download the python3.x latest from their official <a href="https://www.python.org/downloads/release/python-363/">site</a>. Install it in the folder <code class="highlighter-rouge">C:\Python36</code>. Then change the python script inside that to <code class="highlighter-rouge">python36</code>, so that we can distinguish between both version. Finally add directory to the system environment variable list.</p>
+                    <p>Now next step is to create a virtual environment using the python3.x.It can be done by the following command on command prompt.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Setting up venv </span> </div>
+                            <div><span class="kr">python36 -m venv path_to_folder</span> <span class="c1">// create venv in specified path</span> </div>
+                            <div><span class="kr">source folder_name/Scripts/activate</span> <span class="c1">// activating the venv</span> </div>
+                            <div><span class="kr">deactivate</span> <span class="c1">// deactivating the venv</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Next we have to clone the Odoo11 from the git repository using the following commands.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// cloning Odoo11 </span> </div>
+                            <div><span class="kr">git clone https://www.github.com/odoo/odoo --depth 1 --branch 11.0 --single-branch</span> <span class="c1">// cloning the odoo11</span> </div>
+                            <div><span class="kr">pip3 install -r requirements.txt</span> <span class="c1">// installing the python dependencies</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Activate the venv using the above command, you can verify python version and which python is we using by <code class="highlighter-rouge">pip --version</code> command. After that go to the Odoo11 cloned folder and install the python dependencies using the above command. For this follow the same steps that i described for Odoo10 here also. If you get the <code class="highlighter-rouge">win32service</code> import error install it using the command <code class="highlighter-rouge">pip3 install pywin32</code>. Last but not least run the Odoo11 as follows. And can see the Odoo11 running on <code class="highlighter-rouge">localhost:8069</code>. Finally <code class="highlighter-rouge">deactivate</code> the venv once it is done.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Running Odoo11 </span> </div>
+                            <div><span class="kr">python36 odoo-bin -r odoo -w odoo</span> <span class="c1">// running Odoo with default config</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="extra_config"><a name="extra">Extra References</a></h2>
+                    <p>Consider this tutorial as a basic guide for setting up an Odoo development environment in Windows10. You can switch the setup anyway you like it. For additional reference on troubleshooting, you can check this <a href="https://doc.odoo.com/7.0/install/windows/server/complementary_install_information/">site</a>. For development IDE you can either use <code class="highlighter-rouge">PyCharm</code> or <code class="highlighter-rouge">Eclipse</code>. And there is also a new CLI command <code class="highlighter-rouge"> --dev=all</code> which enables developers to see the result in Odoo without upgrading the module when we change a view definition.Try setting up your own development environment and happy coding.</p>
+
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

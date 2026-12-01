@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Odoo Helper Functions</title>
+    <meta name="description" content="Explanation About Odoo Helper Functions and Its Usage. Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, guide, configure, helper functions, configuration, Tutorial, python, odoo9, odoo8, vishnu arukat, Vishnu Arukat, run odoo">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/odoo-helper-function.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="Odoo Helper Functions">
+  <meta property="og:description" content="Explanation About Odoo Helper Functions and Its Usage. Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/odoo-helper-function.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/helper.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+             </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/helper.png" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2018-04-08 00:00:00 +0100">
+                        <time datetime="2018-04-08T00:00:00+01:00" itemprop="datePublished">
+                            8 Apr 2018
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/odoo-helper-function.html">
+                            Odoo Helper Functions
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <P>In this tutorial we will be going through some of the useful functions that we can use when we are developing for Odoo. These functions include <code class="highlighter-rouge">amount to text translation</code> and <code class="highlighter-rouge">floating point utils</code> etc.</P>
+                    <p>Some of these functions are defined for the smooth working of the Odoo application, because some time Odoo needs to do some operation on the list or comparison between float numbers in lots of modules. Because of this wide usage they have made it as an independent function definitions, we can call them as <code class="highlighter-rouge">helper function</code> if we want.</p>
+                    <p>I will be explaining some of the functions that can be very help full when you are developing for Odoo. These functions are same in every versions from <code class="highlighter-rouge">Odoo 8</code> to  <code class="highlighter-rouge">Odoo 10</code> and can be found in the <a href="https://github.com/odoo/odoo/tree/8.0/openerp/tools">tools</a> folder in any Odoo installation. Below are the commonly used helper functions categories.</p>
+                    <ul>
+                        <li><a href="#amount">Amount To Text Translation</a></li>
+                        <li><a href="#float">Float Utils</a></li>
+                        <li><a href="#image">Image Manipulation</a></li>
+                        <li><a href="#date">Date &amp; Datetime Operation</a></li>
+                    </ul>
+                    <h3 id="amount_to_text"><a name="amount">Amount To Text Translation</a></h3>
+                    <p>These category deals with translation of any numbers to text format in different languages including german, french and english. If you look in the tools folder in Odoo you can see two files <a href="https://github.com/odoo/odoo/blob/8.0/openerp/tools/amount_to_text.py">amount_to_text</a> and <a href="https://github.com/odoo/odoo/blob/8.0/openerp/tools/amount_to_text_en.py">amount_to_text_en</a> , which contain all the function for this category. i have listed some of the functions and it's usage below.</p>
+                    <p>Parameters passes are numbers and currency name as string for all functions. Basic syntax is given below. When importing the function in odoo10, we have to use <code class="highlighter-rouge">odoo</code> instead of <code class="highlighter-rouge">openerp</code></p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="s1">from</span> openerp.tools.amount_to_text <span class="s1">import</span> amount_to_text_fr <span class="c1">// function for french translation</span></div>
+                            <div><span class="s1">from</span> openerp.tools.amount_to_text <span class="s1">import</span> amount_to_text_nl <span class="c1">// function for German Translation</span></div>
+                            <div><span class="s1">from</span> openerp.tools.amount_to_text_en <span class="s1">import</span> amount_to_text <span class="s1">as</span> amount_to_text_en <span class="c1">// function for english translation</span></div>
+                            <div><span class="c1">// calling the function with parameters</span></div>
+                            <div><span class="s1">value1</span> = amount_to_text_fr(451485,'franc')</div>
+                            <div><span class="s1">value2</span> = amount_to_text_nl(451485,'euro')</div>
+                            <div><span class="s1">value3</span> = amount_to_text_en(451485,'dollar')</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>If we print out these values we will get text format of the number that we passed in the given language. As of now Odoo have these three language translations as build in, but we can add more language option by calling the function <code class="highlighter-rouge">add_amount_to_text_function</code> from first file and pass the <code class="highlighter-rouge">lang</code> and <code class="highlighter-rouge">func</code> as the parameters.</p>
+                    <h3 id="float_utils"><a name="float">Float Utils</a></h3>
+                    <p>Float numbers are difficult to represent in any system. As it's values can be entirely different on how you round them, like how many precision and when to round (after or before operation). Decimal precisions are more accurate when representing these kind of numbers, because you are dealing with accounting information.</p>
+                    <p>But unfortunately all Odoo ORM uses float representation. For this reasons Odoo had added some helper functions for us to handle these situations. The main reason for this to increase the speed of the application, as math functions are faster than the normal decimal operations.</p>
+                    <p>These function can be found in the file <a href="https://github.com/odoo/odoo/blob/8.0/openerp/tools/float_utils.py" >float_utils</a>. And some of the useful function and it's syntax are given below.</p>
+                    <p>If you want to go deep into, how Odoo rounds float numbers you can check this discussion <a href="https://bugs.launchpad.net/openobject-server/+bug/882036">link</a>.</p>
+                    <h4><b>float_round</b></h4>
+                    <p>This is used for rounding a float number. The parameters used in and its syntax and explanations are given below</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for rounding numbers</span></div>
+                            <div><span class="s1">from</span> openerp.tools.float_utils  <span class="s1">import</span> float_round <span class="c1">// importing</span></div>
+                            <div><span class="c1">// value - float number</span></div>
+                            <div><span class="c1">// precision_digits - number of fractional digits to round to</span></div>
+                            <div><span class="c1">// precision_rounding - decimal number representing the minimum non-zero value at the desired precision</span></div>
+                            <div><span class="c1">// rounding_method - can be 'HALF-UP' or 'UP'</span></div>
+                            <div><span class="s1">value1</span> = float_round(10.005, precision_digits=2, precision_rounding=None, rounding_method='HALF-UP')</div>
+                            <div><span class="s1">value2</span> = float_round(10.005, precision_digits=None, precision_rounding=2, rounding_method='HALF-UP')</div>
+                            <div><span class="s1">value3</span> = float_round(10.005, precision_digits=2, precision_rounding=None, rounding_method='UP')</div>
+                            <div><span class="s1">value4</span> = float_round(10.005, precision_digits=None, precision_rounding=2, rounding_method='UP')</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>In the parameters only supply one of the <code class="highlighter-rouge">precision_rounding</code> or <code class="highlighter-rouge">precision_digits</code> as parameters not both.</p>
+                    <p>And also rounding method can be either <code class="highlighter-rouge">HALF-UP</code> or <code class="highlighter-rouge">UP</code>. First one will round the number up to the closest number with the rule that <code class="highlighter-rouge">number>=0.5</code> latter one will always round up.</p>
+                    <p>In the above example values will be equal to <code class="highlighter-rouge">value1=10.01</code>, <code class="highlighter-rouge">value2=10.0</code>, <code class="highlighter-rouge">value3=12.0</code> and <code class="highlighter-rouge">value4=10.01</code>.</p>
+                    <h4><b>float_is_zero</b></h4>
+                    <p>This function will return <code class="highlighter-rouge">True</code> or <code class="highlighter-rouge">False</code> based on whether the number can be treated as zero. Basic syntax and parameters are given below.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for float_is_zero</span></div>
+                            <div><span class="s1">from</span> openerp.tools.float_utils  <span class="s1">import</span> float_is_zero <span class="c1">// importing</span></div>
+                            <div><span class="c1">// value - float number</span></div>
+                            <div><span class="c1">// precision_digits - number of fractional digits to round to</span></div>
+                            <div><span class="c1">// precision_rounding - decimal number representing the minimum non-zero value at the desired precision</span></div>
+                            <div><span class="s1">value1</span> = float_is_zero(0.005, precision_digits=2, precision_rounding=None)</div>
+                            <div><span class="s1">value2</span> = float_is_zero(0.005, precision_digits=None, precision_rounding=2)</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>There is also another function called <code class="highlighter-rouge">float_compare</code>, which is different from above function as it will round after computation but here it will round the number first.</p>
+                    <p>In the above example values will be equal to <code class="highlighter-rouge">value1=False</code>, <code class="highlighter-rouge">True</code>.</p>
+                    <h4><b>float_compare</b></h4>
+                    <p>This is for comparing two float values and return <code class="highlighter-rouge">1</code> for greater and <code class="highlighter-rouge">-1</code> for smaller and <code class="highlighter-rouge">0</code> for same. And comparison always related to the first value.</p>
+                    <p>Syntax and parameters are given below.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for float_compare</span></div>
+                            <div><span class="s1">from</span> openerp.tools.float_utils  <span class="s1">import</span> float_compare <span class="c1">// importing</span></div>
+                            <div><span class="c1">// value1 - float number</span></div>
+                            <div><span class="c1">// value2 - float number</span></div>
+                            <div><span class="c1">// precision_digits - number of fractional digits to round to</span></div>
+                            <div><span class="c1">// precision_rounding - decimal number representing the minimum non-zero value at the desired precision</span></div>
+                            <div><span class="s1">value1</span> = float_compare(0.001, 0.002, precision_digits=2, precision_rounding=None)</div>
+                            <div><span class="s1">value2</span> = float_compare(0.001, 0.002, precision_digits=None, precision_rounding=2)</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>In the above example values will be equal to <code class="highlighter-rouge">value1=-1</code>, <code class="highlighter-rouge">0</code>.</p>
+                    <h3 id="image_utils"><a name="image">Image Manipulation</a></h3>
+                    <p>In this category we will look into some basic image related functions. Odoo uses the <code class="highlighter-rouge">Image</code> which is imported from the <code class="highlighter-rouge">PIL</code> python package. You can find more information about these functions in the file <a href="https://github.com/odoo/odoo/blob/8.0/openerp/tools/image.py">image.py</a> .</p>
+                    <h4><b>image_resize_image</b></h4>
+                    <p>This is for resizing the given image to the given size and has following parameters. The source must be base64 encoded version of the image.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for image_resize_image</span></div>
+                            <div><span class="s1">from</span> openerp.tools.image  <span class="s1">import</span> image_resize_image <span class="c1">// importing</span></div>
+                            <div><span class="c1">// size - tuple(width, height)</span></div>
+                            <div><span class="c1">// encoding - 'base64'</span></div>
+                            <div><span class="c1">// filetype -  the output filetype</span></div>
+                            <div><span class="c1">// avoid_if_small - do not resize image if small</span></div>
+                            <div><span class="s1">image_base64</span> = image_resize_image(base64_source=image_base64, size=(width, height), encoding='base64', filetype='PNG')</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>For example you can check the <a href="https://github.com/odoo/odoo/blob/8.0/openerp/addons/base/res/res_company.py#L105">company</a> logo in Odoo. Odoo also apply transparent overlay to the thumbnail created by this function.</p>
+                    <h4><b>image_resize_and_sharpen</b></h4>
+                    <p>This function is used for creating a thumbnail by resizing the image while keeping the aspect ratio. A sharpen filter is applied for a better looking result. Syntax is given below.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for image_resize_and_sharpen</span></div>
+                            <div><span class="s1">from</span> openerp.tools.image  <span class="s1">import</span> image_resize_and_sharpen <span class="c1">// importing</span></div>
+                            <div><span class="c1">// image - PIL.Image.Image()</span></div>
+                            <div><span class="c1">// size - tuple(width, height)</span></div>
+                            <div><span class="c1">// preserve_aspect_ratio - boolea</span></div>
+                            <div><span class="c1">// factor - Sharpen factor (default: 2.0</span></div>
+                            <div><span class="s1">img</span> = image_resize_and_sharpen(image, size, preserve_aspect_ratio=True)</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>This is commonly used when images are saved for website, so used with another function <code class="highlighter-rouge">image_save_for_web</code>. You can check this <a href="https://github.com/odoo/odoo/blob/8.0/addons/website/models/website.py#L607">sample</a> for more information.</p>
+                    <h4><b>image_save_for_web</b></h4>
+                    <p>This will save any image attachment that is uploaded from the website part of the Odoo. Syntax is given below.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for image_save_for_web</span></div>
+                            <div><span class="s1">from</span> openerp.tools.image  <span class="s1">import</span> image_save_for_web <span class="c1">// importing</span></div>
+                            <div><span class="c1">// image - PIL.Image.Image()</span></div>
+                            <div><span class="c1">// fp - File name or file object. If not specified, a bytestring is returned.</span></div>
+                            <div><span class="c1">// format - File format if could not be deduced from image</span></div>
+                            <div><span class="s1">img</span> = image_save_for_web(img, response.stream, format=image.format)</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>For the usage of the function please refer the above example.</p>
+                    <h4><b>image_colorize</b></h4>
+                    <p>This is more interesting function as it can be used to add color to the transparent overlay for an image thumbnail. Example of this can be seen in the partner <code class="highlighter-rouge">Kanban</code> view in Odoo as partner image has different color background.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// function for image_colorize</span></div>
+                            <div><span class="s1">from</span> openerp.tools.image  <span class="s1">import</span> image_colorize <span class="c1">// importing</span></div>
+                            <div><span class="c1">// original - file object on the original image file</span></div>
+                            <div><span class="c1">// randomize - randomize the background color</span></div>
+                            <div><span class="c1">//  color - background-color, if not randomize</span></div>
+                            <div><span class="s1">img</span> = image_colorize(image)</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h4><b>image_get_resized_images</b></h4>
+                    <p>This is a standard tool function that can be used to return a dictionary containing the big, medium and small versions of the source image. This function is meant to be used for the methods of functional fields for models using images.</p>
+                    <p>Example of this function can be seen in the <code class="highlighter-rouge">res.partner</code> model of Odoo : <a href="https://github.com/odoo/odoo/blob/8.0/openerp/addons/base/res/res_partner.py#L283">example</a>. Synatx can be found <a href="https://github.com/odoo/odoo/blob/8.0/openerp/tools/image.py#L204">here</a>.</p>
+                    <h3 id="date_utils"><a name="date">Date &amp; Datetime Operation</a></h3>
+                    <p>In this category, Odoo provides some helper functions to handle date and datetime conversions from string to object and vice versa. You can check the working of this functions in my previous <a href="https://vishnuarukat.github.io/articles/odoo-default-fields#datetime">post</a>.</p>
+                    <p>Like the above functions there are lots of other functions that can be used in our development process. For example for getting the ip address of the host machine you can use the function <code class="highlighter-rouge">detect_ip_addr</code> from <code class="highlighter-rouge">misc</code> file in tools folder.</p>
+                    <p>For more information and function like this you can check the above mentioned folders and files. Each functions have detailed information of what they do and parameters used as docstring.</p>
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

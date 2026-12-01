@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Odoo Configuration File</title>
+    <meta name="description" content="Explanation About Odoo Configuration File Parameters. Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, guide, configure, configuration file, descriptor, manifest file, Tutorial, python, odoo9, vishnu arukat, Vishnu Arukat, descriptor parameters, configuration parameters, run odoo">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/odoo9-configuration-files.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="Odoo Configuration File">
+  <meta property="og:description" content="Explanation About Odoo Configuration File Parameters. Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/odoo9-configuration-files.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/configuration.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/configuration.png" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2018-01-07 00:00:00 +0100">
+                        <time datetime="2018-01-07T00:00:00+01:00" itemprop="datePublished">
+                            7 Jan 2018
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/odoo9-configuration-files.html">
+                            Odoo Configuration File
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <P>In this tutorial we will be going through one of the important files in Odoo  <code class="highlighter-rouge">odoo.conf(any name)</code>. Configuration files are used for specifying the configuration parameters for running the Odoo. There is also another important file in Odoo <code class="highlighter-rouge">__openerp__.py</code>, also called manifest or descriptor files. In case Odoo10 and above this file is renamed as <code class="highlighter-rouge">__manifest__.py</code> but the content will be same.</P>
+                    <p>We will be using the <code class="highlighter-rouge">Odoo9</code> as an example and will explain all the parameters used in configuration file.</p>
+                    <p>As we know Odoo runs with some default configurations, but can be changed according to our need. As i mentioned in the previous <a href="https://vishnuarukat.github.io/articles/guide-for-odoo-cli-commands.html">tutorial</a> about Odoo CLI commands, we can run Odoo with simply specifying the config file path thus eliminating the long cli commands. Both contains same parameters but <code class="highlighter-rouge">hyphens</code> are replaced by <code class="highlighter-rouge">underscore</code>. Odoo loads the configuration in 3 steps.First loading the default configuration and second from the configuration file then last from the cli configuration that we supplied each time it will overwrite the previous one. Odoo configuration handeled by the python <code class="highlighter-rouge">ConfigParser</code> module. If you want to know what Odoo is doing with the configuration parameters from both cli and configuration file, i would suggest you to refer this <a href="https://github.com/odoo/odoo/blob/9.0/openerp/tools/config.py">link</a>.</p>
+                    <p>As configuration parameters can be supplied using the cli commands or configuration file. The basic package <code class="highlighter-rouge">optparse</code> has been modified to cope with this issue. The <code class="highlighter-rouge">default</code> parameter in the <code class="highlighter-rouge">optparse</code> is changed to <code class="highlighter-rouge">my_default</code>. You can see this change in the above mentioned link for every <code class="highlighter-rouge">group.add_option</code> functions. For generating a sample configuration file we can use the following cli code. This will have the default values that hardcoded in the code.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// generating the conf file </span> </div>
+                            <div><span class="s1">python</span> odoo.py <span class="s1">--save</span> <span class="s1">--config</span> <span class="kr">odoo.cfg</span> <span class="s1">--stop-after-init</span> <span class="c1">// save the configuration to a file and stop the server</span></div>
+                            <div><span class="c1">// running the Odoo with that conf file</span></div>
+                            <div><span class="s1">python</span> odoo.py <span class="s1">-c</span> <span class="kr">odoo.cfg</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>This would generate the configuration file in the same directory and it will look like <a href="https://pastebin.com/yNGTjwie">this</a>. For explaining each parameter and what they do, i have grouped into several type as follows. This groups can be found in the optparse definition file that i previously mentioned. </p>
+                    <ul>
+                        <li><a href="#basic">Server startup Options</a></li>
+                        <li><a href="#xmlrpc">XML-RPC / HTTP</a></li>
+                        <li><a href="#web">WEB Interface Options</a></li>
+                        <li><a href="#test">Testing Options</a></li>
+                        <li><a href="#log">Logging Options</a></li>
+                        <li><a href="#smtp">SMTP Options</a></li>
+                        <li><a href="#database">Database related Options</a></li>
+                        <li><a href="#security">Security-related Options</a></li>
+                        <li><a href="#advanced">Advanced Options</a></li>
+                        <li><a href="#multi">Multiprocessing Options</a></li>
+                        <li><a href="#other">Other Options</a></li>
+                    </ul>
+
+                    <h3 id="startup_conf"><a name="basic">Server startup Options</a></h3>
+                    <p>Following are the server startup options</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// start up options</span> </div>
+                            <div><span class="s1">admin_passwd</span> = admin <span class="c1">// admin password for PostgreSQL database</span></div>
+                            <div><span class="s1">csv_internal_sep</span> = , <span class="c1">// default CSV separator for import and export</span></div>
+                            <div><span class="s1">without_demo</span> = False <span class="c1">// disable loading demo data for modules to be installed</span></div>
+                            <div><span class="s1">import_partial</span> = path to file <span class="c1">// enabling the partial import in Odoo</span></div>
+                            <div><span class="s1">pidfile</span> = path to file <span class="c1">// storing the process id of Odoo</span></div>
+                            <div><span class="s1">addons_path</span> = /full/path/to/addons <span class="c1">// specify additional addons paths (separated by commas)</span></div>
+                            <div><span class="s1">server_wide_modules</span> = web,web_kanban <span class="c1">// Comma-separated list of server-wide modules</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>For the parameter <code class="highlighter-rouge">without_demo</code>, is really a database-creation flag. It does work when installing things into a completely empty database (just created with createdb).Other cases aren't supported, in the best cases the option is essentially ignored and in the worst cases it can leave the database in a state requiring manual intervention. You can set <code class="highlighter-rouge">without_demo=WITHOUT_DEMO</code> for disabling all demo data. You can also specify different modules by seperated by commas. This is usually a command line option so that you have to specify the correct database to use.</p>
+                    <p><code class="highlighter-rouge">import_partial</code> this option is used in situations like big data importing, where you have large quantity of data to be imported. When you import data using normal settings, Odoo will check if any errors in the list. And if no errors encountered the whole data is imported at once. But when we enable the <code class="highlighter-rouge">import_partial</code> in conf file which accept a path to a file, Odoo will import data line by line and if any error occurs Odoo will copy that to the file specified. So that you can correct the errors in the unsuccessful list and import it again. No need to import the whole data again as in the first case. </p>
+                    <p><code class="highlighter-rouge">pidfile</code> is used to store the process id of Odoo. So we can start or stop the Odoo server process by using the pid.</p>
+                    <p><code class="highlighter-rouge">addons_path</code> stores absolute path of all addons folders. As default this will have the path to Odoo basic addons, but can provide additional absolute path by seperated by commas. There is also a check whether the supplied addons path is correct or not using <code class="highlighter-rouge">_check_addons_path</code> function. This function can be seen in the <code class="highlighter-rouge">optparse</code> option callback for <code class="highlighter-rouge">--addons-path</code>.</p>
+                    <p>The option <code class="highlighter-rouge">server_wide_modules</code> is used to define those modules that need to be loaded at first when Odoo starts, using that option you could be sure that your module is loaded. It doesn't matter if the module is installed or not. Default to "web" to ensure the controllers and webciient resources are properly loaded before anything else.</p>
+
+                    <h3 id="xmlrpc_conf"><a name="xmlrpc">XML-RPC / HTTP</a></h3>
+                    <p>This group will be all about the xmlrpc configuration like binding the server to an ip and specifying a port to run it.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//XML-RPC / HTTP</span> </div>
+                            <div><span class="s1">xmlrpc</span> = True <span class="c1">// disable the xmlrpc protocol</span></div>
+                            <div><span class="s1">xmlrpc_interface</span> = 127.0.0.1 <span class="c1">// Specify the TCP IP address for the XML-RPC protocol.</span></div>
+                            <div><span class="s1">xmlrpc_port </span> = 8069 <span class="c1">// disable loading demo data for modules to be installed.</span></div>
+                            <div><span class="s1">longpolling_port </span> = 8072 <span class="c1">// specify the TCP port for longpolling requests.</span></div>
+                            <div><span class="s1">proxy_mode</span> = False <span class="c1">// Enable correct behavior when behind a reverse proxy</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>The first option <code class="highlighter-rouge">xmlrpc</code> enable us to connect to Odoo if it is set as <code class="highlighter-rouge">True</code>. You can check this by simply using the following code and switching  xmlrpc to <code class="highlighter-rouge">False</code>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//xmlrpc protocol check</span> </div>
+                            <div><span class="s1">import</span> xmlrpclib <span class="c1">// importing the xmlrpclib module</span></div>
+                            <div><span class="s1">common</span> = <span class="s1">xmlrpclib.ServerProxy</span>('http://localhost:8069/xmlrpc/2/common') <span class="c1">// Connecting to running Odoo using xmlrpc</span></div>
+                            <div><span class="s1">print</span> common.version() <span class="c1">// if connected it will print the version of Odoo</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Option <code class="highlighter-rouge">xmlrpc_interface</code> is used to supply the TCP IP address which can be used to bind the server. By default it is <code class="highlighter-rouge">0.0.0.0</code> that is it will listen on any interface.</p>
+                    <p>When running multiple instances of Odoo in one machine, we have to specify different <code class="highlighter-rouge">xmlrpc_port</code> for each one. Default xmlrpc port is <code class="highlighter-rouge">8069</code>.</p>
+                    <p><code class="highlighter-rouge">longpolling_port</code> is specifically used only when <code class="highlighter-rouge">workers</code> are non zero which is relates to Multiprocessing. For this to work correctly we need to have <code class="highlighter-rouge">gevent</code> and <code class="highlighter-rouge">psycogreen</code> python packages installed. The default port for <code class="highlighter-rouge">longpolling_port</code> is 8072.</p>
+                    <p>Option <code class="highlighter-rouge">proxy_mode</code> accepts True/False values. For security reasons, it's important for Odoo to make sure the proxy_mode parameter is set to True. The reason for this is that, when Nginx acts as a proxy, all request will appear to come from the server itself instead of the remote IP address. Setting the <code class="highlighter-rouge">X-Forwarded-For</code> header in the proxy and enabling <code class="highlighter-rouge">proxy_mode</code> solves that. But enabling <code class="highlighter-rouge">proxy_mode</code> without forcing this header at the proxy level would allow anyone to spoof their remote address.and also enables when sending any email it will leave the internal port number from the link if <code class="highlighter-rouge">proxy_mode</code> is on.</p>
+
+                    <h3 id="web_conf"><a name="web">WEB Interface Options</a></h3>
+                    <p>This group has only one option which is given below.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//web option </span> </div>
+                            <div><span class="s1">dbfilter</span> = .* <span class="c1">// Filter listed database REGEXP</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>This option is for filtering out database. Useful for the production and also we can supply any regular expressions, if we want match the db with the sub domain.</p>
+
+                    <h3 id="test_conf"><a name="test">Testing Options</a></h3>
+                    <p>The following options are used for testing Odoo module wise. These test are mainly run in demo database so that we can avoid any errors.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//testing options</span> </div>
+                            <div><span class="s1">test_enable</span> = False <span class="c1">// Enable YML and unit testing in odoo.</span></div>
+                            <div><span class="s1">test_file</span> = False <span class="c1">// Launch a python or YML test file. test_enable must be True.</span></div>
+                            <div><span class="s1">test_report_directory </span> = False <span class="c1">// Path to the file directory.</span></div>
+                            <div><span class="s1">test_commit </span> = False <span class="c1">// Commit database changes performed by YAML or XML tests.</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>The result of the test can be stored in a file specified by the <code class="highlighter-rouge">test_report_directory</code>. If i would start to explain all the testing option it will take time. So I will leave this to another blog.</p>
+
+                    <h3 id="log_conf"><a name="log">Logging Options</a></h3>
+                    <p>This group describes all the options that can be used to handle the logging property in Odoo. For more information on how Odoo handles logging you can check this <a href="https://github.com/odoo/odoo/blob/9.0/openerp/netsvc.py">file</a>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//logging options</span> </div>
+                            <div><span class="s1">logfile</span> = None <span class="c1">// Specify the log file to store the log details.</span></div>
+                            <div><span class="s1">logrotate</span> = False <span class="c1">// True/False. If True, create a daily log file and keep 30 files.</span></div>
+                            <div><span class="s1">log_handler</span> = :INFO <span class="c1">// setup a handler at LEVEL for a given PREFIX.</span></div>
+                            <div><span class="s1">log_level </span> = info <span class="c1">// specify the level of the logging.</span></div>
+                            <div><span class="s1">log_db_level </span> = warning <span class="c1">// Logging database level.</span></div>
+                            <div><span class="s1">log_db </span> = False <span class="c1">// Specify the Logging database.</span></div>
+                            <div><span class="s1">syslog </span> = False <span class="c1">// Send the log to the syslog server.</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>The option <code class="highlighter-rouge">log_level</code> can be used to specify the log level which can take any values from the below list. <code class="highlighter-rouge">logrotate</code> is for creating daily log file and it uses python-logging <code class="highlighter-rouge">TimedRotatingFileHandler</code>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//default logging levels</span> </div>
+                            <div><span class="s1">levels</span> = [
+            <span class="s1">'info'</span>, <span class="s1">'debug_rpc'</span>, <span class="s1">'warn'</span>, <span class="s1">'test'</span>, <span class="s1">'critical'</span>,
+            <span class="s1">'debug_sql'</span>, <span class="s1">'error'</span>, <span class="s1">'debug'</span>, <span class="s1">'debug_rpc_answer'</span>, <span class="s1">'notset'</span>
+        ]</div>
+
+                            </code>
+                        </pre>
+                    </figure>
+                    <p> <code class="highlighter-rouge">log_handler</code> can be a list of ‘module:log_level’ pairs. The default value is ‘:INFO’ – it means the default logging level is ‘INFO’ for all modules. The following are the rest of the logging options.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//default logging handlers</span> </div>
+                            <div><span class="s1">DEFAULT_LOG_CONFIGURATION</span> = [
+    <span class="s1">'openerp.workflow.workitem:WARNING',</span>
+    <span class="s1">'openerp.http.rpc.request:INFO',</span>
+    <span class="s1">'openerp.http.rpc.response:INFO',</span>
+    <span class="s1">'openerp.addons.web.http:INFO',</span>
+    <span class="s1">'openerp.sql_db:INFO',</span>
+        <span class="s1">':INFO',</span>
+]
+</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>For the <code class="highlighter-rouge">syslog</code>  and <code class="highlighter-rouge">logfile</code> are exclusive in nature .That is only one works at a time. The <code class="highlighter-rouge">syslog</code> files can be stored in the following paths defined as follows for different operating system. This code can be found in the above mentioned link. And for more information on the python logging you can check this <a href="https://docs.python.org/2/library/logging.handlers.html">docs</a>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//defining the path to syslog</span> </div>
+                            <div><span class="s1">if</span> tools.config['syslog']:
+    <span class="c1"># SysLog Handler</span>
+    <span class="s1">if</span> os.name == 'nt':
+        <span class="s1">handler</span> = <span class="s1">logging.handlers.NTEventLogHandler</span>("%s %s" % (release.description, release.version))
+    <span class="s1">elif</span> platform.system() == 'Darwin':
+       <span class="s1"> handler</span> = <span class="s1">logging.handlers.SysLogHandler</span>('/var/run/log')
+    <span class="s1">else</span>:
+       <span class="s1"> handler</span> = <span class="s1">logging.handlers.SysLogHandler</span>('/dev/log')</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h3 id="smtp_conf"><a name="smtp">SMTP Options</a></h3>
+                    <p>As know we can set the Odoo SMTP configuration for outgoing email in the gui we can also add that in the odoo configuration by following parameters.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//SMTP configuration</span> </div>
+                            <div><span class="s1">smtp_server</span> = localhost  <span class="c1">// specify the SMTP server for sending email</span></div>
+                            <div><span class="s1">smtp_port</span> = 25 <span class="c1">// specify the SMTP port</span></div>
+                            <div><span class="s1">smtp_ssl</span> = False <span class="c1">// if true, SMTP connections will be encrypted with SSL (STARTTLS)</span></div>
+                            <div><span class="s1">smtp_user</span> = False <span class="c1">// specify the SMTP username for sending email</span></div>
+                            <div><span class="s1">smtp_password</span> = False <span class="c1">// specify the SMTP password for sending email</span></div>
+                            <div><span class="s1">email_from</span> = False <span class="c1">// specify the SMTP email address for sending email</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>This is similar as the option that we set in Odoo outgoing email server configuration. For example for gmail these settings can be found in the following <a href="https://support.google.com/mail/answer/7126229?hl=en">link</a>.</p>
+                    <h3 id="database_conf"><a name="database">Database related Options</a></h3>
+                    <p>The following are the database related option in the Odoo configuration file.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//Database options</span> </div>
+                            <div><span class="s1">db_name</span> = False  <span class="c1">// specify the database name</span></div>
+                            <div><span class="s1">db_user</span> = odoo <span class="c1">// specify the database user name</span></div>
+                            <div><span class="s1">db_password</span> = False <span class="c1">// specify the database password</span></div>
+                            <div><span class="s1">pg_path</span> = None <span class="c1">// specify the psql executable path</span></div>
+                            <div><span class="s1">db_host</span> = False <span class="c1">// specify the database host</span></div>
+                            <div><span class="s1">db_port</span> = False <span class="c1">// sspecify the database port</span></div>
+                            <div><span class="s1">db_maxconn</span> = 64 <span class="c1">// specify the the maximum number of physical connections to posgresql</span></div>
+                            <div><span class="s1">db_template</span> = template1 <span class="c1">// specify a custom database template to create a new database</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>These options are useful when you have multiple versions of <code class="highlighter-rouge">PostgreSQL</code> running. So Odoo can use the above details to connect to the database.</p>
+
+                    <h3 id="security_conf"><a name="security">Security-related Options</a></h3>
+                    <p>This group have only one option. Which is used to disable the listing of database in Odoo. This is very useful in production state.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//security options</span> </div>
+                            <div><span class="s1">list_db</span> = True  <span class="c1">// disable the ability to return the list of databases</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h3 id="advanced_conf"><a name="advanced">Advanced Options</a></h3>
+                    <p>This group of option deals with the memory management and other advanced options that we can use with Odoo configuration.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//advanced options</span> </div>
+                            <div><span class="s1">debug_mode</span> = False  <span class="c1">// enable debug mode</span></div>
+                            <div><span class="s1">osv_memory_count_limit</span> = False  <span class="c1">// Force a limit on the maximum number of records kept in the virtual</span></div>
+                            <div><span class="s1">osv_memory_age_limit</span> = True  <span class="c1">// Force a limit on the maximum age of records kept in the virtual</span></div>
+                            <div><span class="s1">max_cron_threads</span> = 2  <span class="c1">// Maximum number of threads processing concurrently cron jobs</span></div>
+                            <div><span class="s1">unaccent</span> = False  <span class="c1">// Use the unaccent function provided by the database when available.</span></div>
+                            <div><span class="s1">geoip_database</span> = /usr/share/GeoIP/GeoLiteCity.dat  <span class="c1">// Absolute path to the GeoIP database file</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Odoo as a server application needs memory to work properly. For that we can use above options for setting memory parameters. For example <code class="highlighter-rouge">osv_memory_count_limit</code> handles the max count of records that is kept in the osv_memory tables and <code class="highlighter-rouge">osv_memory_age_limit</code> marks how much long it has to be stored in the memory. Default for that is 1 hour.</p>
+                    <p><code class="highlighter-rouge">max_cron_threads</code> option is for Maximum number of threads processing concurrently cron jobs (default 2). You may set it to zero for the cron jobs to disturb your other work/processes. Setting bigger values will cause to run the Odoo cron for several times. Usually these option are used in conjunction with multiprocessing options.</p>
+                    <p><code class="highlighter-rouge">unaccent</code> option is for distinguishing between the  café  (with accent) and cafe (without accent) data. This is part of the database and you can see this <a href="https://www.odoo.com/forum/help-1/question/how-to-search-without-accented-characters-1229">link</a> on how to implementing it.</p>
+                    <p><code class="highlighter-rouge">geoip_database</code> points to the path where your geoip database is stored. This database can be used to identify Origin of User in case of Website. This will matches the each users who are logged in as with the <code class="highlighter-rouge">geoip_database</code> and determine the location.this is also useful for website to convert to the user language using the country code from the <code class="highlighter-rouge">geoip_database</code>.</p>
+
+                    <h3 id="multi_conf"><a name="multi">Multiprocessing Options</a></h3>
+                    <p>Odoo provides its own configuration for multiprocessing. As default Odoo uses only one process. But in production states the number users and quantity of data will be large. So Odoo need to handle significant workload, to enable the multiprocessing we can set <code class="highlighter-rouge">workers</code> option greater than one. Some of the other options are given below. You can visit the Odoo <a href="https://www.odoo.com/documentation/10.0/setup/deploy.html">site</a> for more detailed explanation. Multiprocessing option currently not available on Windows.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//multiprocessing options</span> </div>
+                            <div><span class="s1">workers</span> = 0  <span class="c1">// Specify the number of workers, 0 disable prefork mode.</span></div>
+                            <div><span class="s1">limit_memory_soft</span> = 629145600  <span class="c1">// Maximum allowed virtual memory per worker, when reached the worker be reset after the current request</span></div>
+                            <div><span class="s1">limit_memory_hard</span> = 1677721600  <span class="c1">// Maximum allowed virtual memory per worker, when reached, any memory allocation will fail</span></div>
+                            <div><span class="s1">limit_request</span> = 8192  <span class="c1">// Maximum number of request to be processed per worker</span></div>
+                            <div><span class="s1">limit_time_cpu</span> = 600  <span class="c1">// Maximum allowed CPU time per request</span></div>
+                            <div><span class="s1">limit_time_real</span> = 1200 <span class="c1">// Maximum allowed Real time per request</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>When running in multiprocessing mode log will look similar to below. Workers split between <code class="highlighter-rouge">WorkerHTTP</code> and <code class="highlighter-rouge">WorkerCron</code>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div>2016-03-10 13:55:09,602 15504 <span class="s1">INFO </span>? openerp.service.server: Worker WorkerHTTP (15504) alive
+                    2016-03-10 13:55:09,606 15503 <span class="s1">INFO</span> ? openerp.service.server: Worker WorkerHTTP (15503) alive
+                    2016-03-10 13:55:09,625 15507 <span class="s1">INFO</span> ? openerp.service.server: Worker WorkerCron (15507) alive
+                    2016-03-10 13:55:09,628 15506 <span class="s1">INFO</span> ? openerp.service.server: Worker WorkerCron (15506) alive
+                    2016-03-10 13:55:09,629 15508 <span class="s1">INFO</span> ? openerp.service.server: Worker WorkerCron (15508) alive
+                    2016-03-10 13:55:09,629 15509 <span class="s1">INFO</span> ? openerp.service.server: Worker WorkerCron (15509) alive</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>In previous versions Odoo was using <code class="highlighter-rouge">Gunicorn</code>. Even though it uses the same principle, it has been modified to make the Odoo deployment easier.</p>
+
+                    <h3 id="other_conf"><a name="other">Other Options</a></h3>
+                    <p>There are two more useful options in Odoo which are as follows</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//other options</span> </div>
+                            <div><span class="s1">data_dir</span> = path to dir <span class="c1">//Directory where to store Odoo data.</span></div>
+                            <div><span class="s1">translate_modules</span> = ['all']<span class="c1">//specify modules to export for transalation.</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>In the <code class="highlighter-rouge">odoo v7</code> and older, the attachments are stored in the database but we can move that to a directory by setting ir.config_parameter in Odoo to the folder path with key as ir_attachment.location. But in <code class="highlighter-rouge">odoo 8</code> and onwards there is a configuration parameter called <code class="highlighter-rouge">data_dir</code> which stores data in local storage and adds link to that data from the db. When we have bigger database we start thinking about moving that data out of database.</p>
+
+                    <br/>
+                    <p>These are the main configuration options that we can use with Odoo. Try running with this options.</p>
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

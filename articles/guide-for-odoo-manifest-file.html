@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Odoo Descriptor File</title>
+    <meta name="description" content="Explanation About Odoo Descriptor File Parameters. Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, guide, configure, descriptor file, configuration, manifest file, Tutorial, python, odoo9, vishnu arukat, Vishnu Arukat, descriptor parameters, configuration parameters, run odoo">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/guide-for-odoo-manifest-file.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="Odoo Descriptor File">
+  <meta property="og:description" content="Explanation About Odoo Descriptor File Parameters. Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/guide-for-odoo-manifest-file.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/descriptor.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/descriptor.png" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2018-03-24 00:00:00 +0100">
+                        <time datetime="2018-03-24T00:00:00+01:00" itemprop="datePublished">
+                            24 Mar 2018
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/guide-for-odoo-manifest-file.html">
+                            Odoo Descriptor File
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <P>In this tutorial we will be going through one of the important files in Odoo, <code class="highlighter-rouge">__openerp__.py</code> which is called manifest or descriptor files. In case Odoo10 and above this file is renamed as <code class="highlighter-rouge">__manifest__.py</code> because of the change from <code class="highlighter-rouge">openerp</code> to <code class="highlighter-rouge">odoo</code> but the content will be same.</P>
+                    <p><code class="highlighter-rouge">PS :</code>This file was called <code class="highlighter-rouge">__terp__.py</code> when Odoo was known as <code class="highlighter-rouge">TinyERP</code>.</p>
+                    <p>We will be using the <code class="highlighter-rouge">Odoo9</code> as an example and will explain all the parameters used in manifest file.</p>
+                    <p>We will be going through how a descriptor file is created and what are it's uses and all the important parameters in the file. And finally we will look into Odoo code structure to analyse what exactly, odoo do with this file.</p>
+                    <p>Basically the descriptor file holds all the information about the module, from module name to all the xml and js files. So this is like a metadata of the module. Every module must contain this information in order to be installed. It declares files that will be parsed during the initialization of the server, and also to determine the different dependencies of the module. This file contains a single Python dictionary, each dictionary key specifying a module metadata.</p>
+                    <p>Below are the basic parameters of the manifest file.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//Odoo descriptor file options</span> </div>
+                            <div><span class="s1"># -*- coding: utf-8 -*-</span> </div>
+                            <div><b>{</b></div>
+                                <div><span class="s1">'name':</span> 'Name Of Module',</div>
+                                <div><span class="s1">'summary':</span> 'short_description',</div>
+                                <div><span class="s1">'version':</span> '1.0',</div>
+                                <div><span class="s1">'description':</span> 'reStructuredText_description',</div>
+                                <div><span class="s1">'author':</span> 'VishnuArukat',</div>
+                                <div><span class="s1">'website':</span> 'https://vishnuarukat.github.io',</div>
+                                <div><span class="s1">'license':</span> 'AGPL-3',</div>
+                                <div><span class="s1">'category':</span> 'Uncategorized',</div>
+                                <div><span class="s1">'depends':</span> [ 'base' ],</div>
+                                <div><span class="s1">'data':</span> [
+                                                                        'security/module_name.xml',
+                                                                        'security/ir.model.access.csv'],</div>
+                                <div><span class="s1">'demo':</span> ['demo/demo.xml'],</div>
+                                <div><span class="s1">'auto_install':</span> False,</div>
+                                <div><span class="s1">'maintainer':</span> 'OpenERP SA',</div>
+                                <div><span class="s1">'application':</span> True,</div>
+                                <div><span class="s1">'installable':</span> True,</div>
+                                <div><span class="s1">'sequence':</span> 10,</div>
+                                <div><span class="s1">'css':</span> [ 'static/src/css/style.css' ],</div>
+                                <div><span class="s1">'images':</span> [ 'images/src/img/image.png' ],</div>
+                                <div><span class="s1">'qweb':</span> [ 'static/src/xml/template.xml' ],</div>
+                                <div><span class="s1">'test':</span> [ 'test/test_file.yml' ],</div>
+                                <div><span class="s1">'external_dependencies':</span> { 'python' : ['ldap'] },</div>
+                                <div><span class="s1">'pre_init_hook':</span> 'function_name', <span class="c1">//optional</span></div>
+                                <div><span class="s1">'post_init_hook':</span> 'function_name', <span class="c1">//optional</span></div>
+                                <div><span class="s1">'uninstall_hook':</span> 'function_name', <span class="c1">//optional</span></div>
+                            <div><b>}</b></div>
+                            <div><span class="c1">//important to add new line</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Now we will look into more detailed explanation about all the key words in the descriptor file.</p>
+                    <h4><b>name</b></h4>
+                    <p>This is required parameter which represent the human-readable name of the module. It must be non-technical name of the module.</p>
+                    <h4><b>summary</b></h4>
+                    <p>Short description of the module.For example you can tell what business logic is implemented by this module.</p>
+                    <h4><b>version</b></h4>
+                    <p>As per the <code class="highlighter-rouge">OCA</code> guide lines for the coding standard, the version number in the module manifest should be the Odoo major version (e.g. 9.0) followed by the module x.y.z version numbers. For example: 9.0.1.0.0 is expected for the first release of an 9.0 module. </p>
+                    <p>The x.y.z version numbers follow the semantics breaking.feature.fix</p>
+                    <ul>
+                        <li><code class="highlighter-rouge">x</code> increments when the data model or the views had significant changes. Data migration might be needed, or depending modules might be affected.</li>
+                        <li><code class="highlighter-rouge">y</code> increments when non-breaking new features are added. A module upgrade will probably be needed.</li>
+                        <li><code class="highlighter-rouge">z</code> increments when bugfixes were made. Usually a server restart is needed for the fixes to be made available.</li>
+                    </ul>
+                    <p>If applicable, breaking changes are expected to include instructions or scripts to perform migration on current installations. Or you can use the more trivial system, like only specifying the version with <code class="highlighter-rouge">1.0</code> as base and incrementing them when we change something.</p>
+                    <p>You can find out more about the <code class="highlighter-rouge">OCA</code> guide lines in <a href="https://github.com/OCA/maintainer-tools/blob/master/CONTRIBUTING.md">here</a>.</p>
+                    <h4><b>description</b></h4>
+                    <p>This contains an extended information about the module. This should be in reStructuredText format. Or you can use separate html file and put that in the folder path <code class="highlighter-rouge">static/description/index.html</code>, here you can put module image icon, Odoo will automatically add to the module information.</p>
+                    <h4><b>author</b></h4>
+                    <p>name of the module creator. The value must be in string format.</p>
+                    <h4><b>website</b></h4>
+                    <p>This is an optional parameter, for adding your website to the module description.</p>
+                    <h4><b>license</b></h4>
+                    <p>For every module to be published there should be a licence attached to it. As default Odoo uses opene source licence <code class="highlighter-rouge">AGPL-3</code>. In fact, the nature of the AGPL License requires all Odoo modules to be always published under the same License as the rest of the system, because they are really components of the same software. See also the <a href="https://www.odoo.com/documentation/user/9.0/legal.html">License</a> page of Odoo for more details. If you are developing for Odoo enterprise version then you can use special licence <code class="highlighter-rouge">OpenERP AGPL + Private</code>, which allows you to make a private module and not be required to give the source code to all users. Some of the common licences that Odoo uses can be seen <a href="https://github.com/odoo/odoo/blob/9.0/openerp/addons/base/module/module.py#L283">here</a>.</p>
+                    <h4><b>category</b></h4>
+                    <p>This is for classify the created module. There are some sample categories, which are provided by the Odoo. By default, if no category is specified Odoo will use <code class="highlighter-rouge">Uncategorized</code>. You can see all the categories by following this <a href="https://github.com/odoo/odoo/blob/9.0/openerp/addons/base/module/module_data.xml">link</a>. You can also create new categories by specifying the name in the <code class="highlighter-rouge">__openerp__.py or __manifest__.py</code> file. Also can create category hierarchies using the separator <code class="highlighter-rouge">/</code> for eg: <code class="highlighter-rouge">Foo / Bar</code>.</p>
+                    <h4><b>depends</b></h4>
+                    <p>This key contain a list of string which specifies all the dependent module of your module. This will ensure that Odoo will load those modules before loading your's. Adding correct dependencies to your module make the deployment more smoother.</p>
+                    <h4><b>data</b></h4>
+                    <p>It is a list of path to all the data files including <code class="highlighter-rouge">xml</code> and <code class="highlighter-rouge">csv</code> files that needed to be loaded when installing the module. List contain relative path for the data files from the module as the root directory.</p>
+                    <h4><b>demo</b></h4>
+                    <p>This is also list of data files which are only loaded when <code class="highlighter-rouge">demonstration</code> mode is activated. When you want to load some sample data, you can use this feature.</p>
+                    <h4><b>auto_install</b></h4>
+                    <p>By default this will be <code class="highlighter-rouge">False</code>. If it is <code class="highlighter-rouge">True</code>, the module will be automatically installed if all it's dependencies are installed.</p>
+                    <h4><b>maintainer</b></h4>
+                    <p>Person or entity in charge of the maintenance of this module, by default it is assumed that the author is the maintainer.</p>
+                    <h4><b>application</b></h4>
+                    <p>As default the value is <code class="highlighter-rouge">False</code>. If it is <code class="highlighter-rouge">True</code>, This represent whether the module is independent of other modules and provide new business logic to the system and considered as an application other than providing some tweaks to the existing logic.</p>
+                    <h4><b>installable</b></h4>
+                    <p>This enables the user to install the module from web ui. By default the value is <code class="highlighter-rouge">False</code>.</p>
+                    <h4><b>sequence</b></h4>
+                    <p>This represent the order of the module to be displayed. By default it is <code class="highlighter-rouge">100</code>.</p>
+                    <h4><b>css</b></h4>
+                    <p>Specify css files with custom rules to be imported, these files should be located in <code class="highlighter-rouge">static/src/css</code> inside the module.</p>
+                    <h4><b>images</b></h4>
+                    <p>Specify image files to be used by the module.</p>
+                    <h4><b>qweb</b></h4>
+                    <p>This is for loading all your qweb templates. This is a list of all qweb template files. For importing all the qweb templates in a folder you can use the format <code class="highlighter-rouge">'qweb': ['static/src/xml/*.xml']</code>.</p>
+                    <h4><b>test</b></h4>
+                    <p>This loads all the <code class="highlighter-rouge">yaml</code> test files. Odoo now support two type of testing methods <code class="highlighter-rouge">yaml</code> and python testing using the module <code class="highlighter-rouge">unittest</code>. In future <code class="highlighter-rouge">yaml</code> testing will be dropped and more focuses will be on python unit testing.</p>
+                    <h4><b>external_dependencies</b></h4>
+                    <p>A dictionary containing python and/or binary dependencies. For python dependencies, the <code class="highlighter-rouge">python</code> key must be defined for this dictionary and a list of python modules to be imported should be assigned to it. For binary dependencies, the <code class="highlighter-rouge">bin</code> key must be defined for this dictionary and a list of binary executable names should be assigned to it. The module won't be installed if either the python module is not installed in the host machine or the binary executable is not found within the host machine's PATH environment variable. To be in the safer side try to use <code class="highlighter-rouge">try-except</code> while importing  any module, because Odoo will load the python files even if the module is not installed.</p>
+                    <h4><b>pre_init_hook</b></h4>
+                    <p>This is another optional parameter. which accepts a function name in string as an argument. Executes before installation. This will take cursor as an argument. Example of this is given below. Usually this are defined in the module <code class="highlighter-rouge">__init__.py</code>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//pre_init_hook function</span>
+
+<span class="s1">def</span> pre_init_function(<span class="s1">cr</span>)
+
+    <span class="s1">from</span> openerp.service <span class="s1">import</span> common
+
+    <span class="s1">version_info</span> = common.exp_version()
+
+    <span class="s1">print</span> version_info.get('server_serie')
+
+    <span class="s1">return</span> True</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h4><b>post_init_hook</b></h4>
+                    <p>Like <code class="highlighter-rouge">pre_init_hook</code> this is also an optional parameter. Will be called after the installation. Example of the function is defined below. Function takes <code class="highlighter-rouge">cursor(cr)</code> and <code class="highlighter-rouge">registry</code> as an arguments.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">//post_init_hook function</span>
+
+<span class="s1">def</span> post_init_function(<span class="s1">cr</span>, <span class="s1">registry</span>)
+
+    <span class="s1">from</span> openerp.service <span class="s1">import</span> common
+
+    <span class="s1">version_info</span> = common.exp_version()
+
+    <span class="s1">print</span> version_info.get('server_serie')
+
+    <span class="s1">return</span> True</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h4><b>uninstall_hook</b></h4>
+                    <p>Like above two. This function will be called after the module is uninstalled and take <code class="highlighter-rouge">cursor(cr)</code> and <code class="highlighter-rouge">registry</code> as arguments.</p>
+                    <p>As for the behind the scenes of Odoo. if you look in this <a href="https://github.com/odoo/odoo/blob/9.0/openerp/modules/module.py#L242">file</a>. We can see that it loads all the information from each module manifest file. And when the time of database creation this information are updated in the <code class="highlighter-rouge">ir.module.module</code> table, which is part of the <code class="highlighter-rouge">base</code> module. </p>
+                    <p>Hope you have got some idea about the Odoo descriptor file.</p>
+
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

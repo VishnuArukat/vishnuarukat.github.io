@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>How To Make Custom Module In Odoo 10</title>
+    <meta name="description" content="How to make custom module in Odoo 10 . Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, Custom, Module, create, Tutorial, python, vishnu arukat, Odoo10">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/how-to-custom-module-in-odoo-10.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="How To Make Custom Module In Odoo 10">
+  <meta property="og:description" content="How to make custom module in Odoo 10 . Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/how-to-custom-module-in-odoo-10.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/module.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/module.png" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2017-12-05 00:00:00 +0100">
+                        <time datetime="2017-12-05T00:00:00+01:00" itemprop="datePublished">
+                            5 Dec 2017
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/how-to-custom-module-in-odoo-10.html">
+                            How To Make Custom Module In Odoo10
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <p>In this tutorial, i will guide you to create a custom module in Odoo 10. Odoo uses a client-server architecture in which Odoo is the server and the web browser are the clients, which access Odoo using RPC calls. Odoo Modules can either add new business logic or extend the already existing one. Odoo follows a MVC like architecture. And it can be explained as follows.</p>
+                    <ul>
+                        <li><strong>Model</strong> -- defines the structure.</li>
+                        <li><strong>View</strong> -- defines user interface.</li>
+                        <li><strong>Controller</strong> -- defines business logic.</li>
+                    </ul>
+                    <p>This tutorial covers only basic knowledge of module creation. So no inheritance and other information are not included.</p>
+                    <p>I have divided the module creation into five tiers for easy understanding.</p>
+                    <ul>
+                        <li><a href="#structure">Module Structure</a></li>
+                        <li><a href="#model">Model Data</a></li>
+                        <li><a href="#view">View Definition</a></li>
+                        <li><a href="#deploy">Deploying Module</a></li>
+                        <li><a href="#extra">Extra References</a></li>
+                    </ul>
+
+                    <h2 id="module_structure"><a name="structure">Module Structure</a></h2>
+                    <p>Odoo follows specific module structure. For easy way to create a skeletal structure of the module you can use the scaffold command <code class="highlighter-rouge">python odoo.py scaffold my_module /path</code>. For more information you can check my guide on Odoo CLI commands <a href="https://vishnuarukat.github.io/articles/guide-for-odoo-cli-commands.html">here</a>. This will create a basic structure of the module with some sample codes which are commented. Module name must be all small letters and have no space, you can use hyphen instead of space.</p>
+                    <p>In Odoo 10 the descriptor file is named as <code class="highlighter-rouge">__manifest__.py</code> which can be founded at the route of the module, which describes the module information. In older versions this was named as <code class="highlighter-rouge">__openerp__.py</code>. You can use this name, but it is deprecated in the newer version.</p>
+                    <p>If you created your module structure using <code class="highlighter-rouge">scaffold</code> command then there will be some sample data like as follows in <code class="highlighter-rouge">__manifest__.py</code> file.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div>{
+<span class="kr">'name'</span>: "Title",
+<span class="kr">'summary'</span>: "Short subtitle phrase",
+<span class="kr">'description'</span>: """Long description""",
+<span class="kr">'author'</span>: "Vishnu Arukat",
+<span class="kr">'license'</span>: "AGPL-3",
+<span class="kr">'website'</span>: "http://www.example.com",
+<span class="kr">'category'</span>: 'Uncategorized', <span class="c1">#all category can be seen in the base/module/module_data.xml</span>
+<span class="kr">'version'</span>: '10.0.',
+<span class="kr">'depends'</span>: ['base'],
+<span class="kr">'data'</span>: ['views.xml'],
+<span class="kr">'demo'</span>: ['demo.xml'],
+}</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>In every module the two important files are <code class="highlighter-rouge">__manifest__.py</code> and <code class="highlighter-rouge">__init__.py</code>. The latter one is used to make the module importable by Odoo. You have to import every python files or folders conatining python files (route __init__.py)inside <code class="highlighter-rouge">__init__.py</code>. If you want to see what Odoo doing with the descriptor file, check this <a href="https://github.com/odoo/odoo/blob/10.0/odoo/modules/module.py">link</a>. I will explain all the descriptor keywords in another tutorial. These two files must be present in your module. </p>
+
+                    <h2 id="module_data"><a name="model">Model Data</a></h2>
+                    <p>In this phase you have to create business logic files (python files) which contains different fields which are suitable for your application.Example is given below. The file location can be anywhere but i would suggest you to put in the folder <code class="highlighter-rouge">models</code>, either way you have to import it in the <code class="highlighter-rouge">__init__.py</code>.</p>
+                    <p>Below is an example of a application data. For more information on the fields that i used in this example, you can check my tutorial on that <a href="https://vishnuarukat.github.io/articles/odoo-default-fields.html">here</a>. Consider the file name as <code class="highlighter-rouge">hotel_model.py</code>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="s1"># -*- coding: utf-8 -*-</span>
+from <span class="s1">odoo</span> import <span class="s1">models</span>, <span class="s1">fields</span>,<span class="s1"> api</span>
+
+class <span class="s1">HotelManagement</span>(models.Model):
+    <span class="s1">_name</span> = 'hotel.manage'
+    <span class="s1">_description</span> = 'Hotel Management'
+    <span class="s1">_order</span> = 'date desc'
+    <span class="s1">_rec_name</span> = "name"
+
+    <span class="kr">name</span> = fields.<span class="s1">Char</span>(<span class="kr">string=</span>'Table Name',<span class="kr"> size=</span>100,<span class="kr"> translate=</span>False,<span class="kr"> required=</span>True)
+    <span class="kr">date</span> = fields.<span class="s1">Date</span>('Date')
+    <span class="kr">customer_id</span> = fields.<span class="s1">Many2many</span>('res.partner', <span class="kr">string=</span>'Customers')
+    <span class="kr">remarks</span> = fields.<span class="s1">Text</span>('Remarks')
+    <span class="kr">rate</span> = fields.<span class="s1">Selection</span>([('bad', 'Bad'), ('average', 'Average'), ('good', 'Good')],<span class="kr"> string=</span>"Rate")
+    <span class="kr">description</span> = fields.<span class="s1">Html</span>('Description',<span class="kr"> sanitize=</span>True,<span class="kr"> strip_style=</span>False,<span class="kr"> translate=</span>False)
+    <span class="kr">picture</span> = fields.<span class="s1">Binary</span>('Picture')
+    <span class="kr">take_away</span> = fields.<span class="s1">Boolean</span>('Take Away ?')
+    <span class="kr">no_customers</span> = fields.<span class="s1">Integer</span>('No Of Customers', <span class="kr">default=</span>0,<span class="kr"> help=</span>"Total No of customers")
+    <span class="kr">amount</span> = fields.<span class="s1">Float</span>('Total',<span class="kr"> digits=</span>(14, 2))
+    <span class="kr">partner_ids</span> = fields.<span class="s1">One2many</span>('res.partner','order_id',<span class="kr">string=</span>"Customers")
+
+class <span class="s1">ResPartner</span>(models.Model):
+    <span class="s1">_inherit</span> = "res.partner"
+    <span class="kr">order_id</span> = fields.<span class="s1">Many2one</span>('hotel.manage', <span class="kr">string=</span>"Order")</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Add this file to the <code class="highlighter-rouge">__init__.py</code> like <code class="highlighter-rouge">from . import hotel_model</code>. Odoo models are python classes which is added in the central model registry,which is used for later usages by the another models.new models are defined using the <code class="highlighter-rouge">_name ='model name'</code> ,when inheriting a model we can use the <code class="highlighter-rouge">_inherit ="model name"</code>.</p>
+                    <p>Models have structural attributes that describes the model such as _name ,_description,_rec_name and _order which are as follows.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr"></span> <span class="c1">// Application Models</span> </div>
+                            <div><span class="kr">_name</span> <span class="c1">//this act as an internal global identifier for the module.</span> </div>
+                            <div><span class="kr">_description</span> <span class="c1">//for adding the human friendly tiltle for the module.</span>  </div>
+                            <div><span class="kr">_order</span> <span class="c1">//to sort th record by a field can have multiple fields and also specify the order for the sorting like asc or desc.</span></div>
+                            <div><span class="kr">_rec_name</span> <span class="c1">// usually the name is used to represent the model but you can use another field.</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Now the business logic has been defined next is defining the view.</p>
+
+                    <h2 id="view_structure"><a name="view">View Definition</a></h2>
+                    <p>There are many types of views in Odoo, right now, we only look at the <code class="highlighter-rouge">form</code> and <code class="highlighter-rouge">tree</code> views. Below is the example of the view definition. Any view that we add, has to be inside the following tag.</p>
+                    <p>Position of the view files can be anywhere. My suggestion is to put it in the <code class="highlighter-rouge">views</code> folder. Consider the file name as <code class="highlighter-rouge">hotel_view.xml</code>.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Put views inside this</span> </div>
+                            <div>&lt;?<span class="s1">xml</span><span class="kr"> version=</span>"1.0"<span class="kr"> encoding=</span>"utf-8"?&gt;
+&lt;<span class="s1">odoo</span>&gt;
+    &lt;<span class="s1">data</span>&gt;
+        <span class="c1">""view definitions goes here""</span>
+    &lt;/<span class="s1">data</span>&gt;
+&lt;/<span class="s1">odoo</span>&gt;</div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                                <div><span class="c1">// Form view definition</span> </div>
+                                <div>&lt;<span class="s1">record</span><span class="kr"> id=</span>"hotel_manage_view_form" <span class="kr">model=</span>"ir.ui.view"&gt;
+        &lt;<span class="s1">field</span><span class="kr">  name=</span>"name"&gt;Hotel Management Form&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"model"&gt;hotel.manage&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"arch"<span class="kr"> type=</span>"xml"&gt;
+            &lt;<span class="s1">form</span>&gt;
+                &lt;<span class="s1">group</span>&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"name"/&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"customer_id"<span class="kr"> widget=</span>"many2many_tags"/&gt;
+                &lt;<span class="s1">/group</span>&gt;
+                &lt;<span class="s1">group</span>&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"date"/&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"remarks"/&gt;
+                &lt;<span class="s1">/group</span>&gt;
+                &lt;<span class="s1">group</span>&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"rate"/&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"description"/&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"picture"/&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"take_away"/&gt;
+                &lt;<span class="s1">/group</span>&gt;
+                &lt;<span class="s1">group</span>&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"no_customers"/&gt;
+                    &lt;<span class="s1">field</span><span class="kr"> name=</span>"amount"/&gt;
+                &lt;<span class="s1">/group</span>&gt;
+                &lt;<span class="s1">group</span>&gt;
+                     &lt;<span class="s1">field</span><span class="kr"> name=</span>"partner_ids"/&gt;
+                &lt;<span class="s1">/group</span>&gt;
+            &lt;<span class="s1">/form</span>&gt;
+        &lt;<span class="s1">/field</span>&gt;
+    &lt;<span class="s1">/record</span>&gt;</div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                                <div><span class="c1">// Tree view definition</span> </div>
+                                <div>&lt;<span class="s1">record</span><span class="kr"> id=</span>"hotel_manage_view_tree" <span class="kr">model=</span>"ir.ui.view"&gt;
+        &lt;<span class="s1">field</span><span class="kr">  name=</span>"name"&gt;Hotel Management Tree&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"model"&gt;hotel.manage&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"arch"<span class="kr"> type=</span>"xml"&gt;
+            &lt;<span class="s1">tree</span>&gt;
+                &lt;<span class="s1">field</span><span class="kr"> name=</span>"name"/&gt;
+                &lt;<span class="s1">field</span><span class="kr"> name=</span>"date"/&gt;
+                &lt;<span class="s1">field</span><span class="kr"> name=</span>"amount"/&gt;
+            &lt;<span class="s1">/tree</span>&gt;
+        &lt;<span class="s1">/field</span>&gt;
+    &lt;<span class="s1">/record</span>&gt;</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>After defining the views we need to add a <code class="highlighter-rouge">menu</code> and an <code class="highlighter-rouge">action</code> to that menu, only after that we can see the defined views in Odoo. Even if you don't define the tree or form view Odoo will create a default tree view for that model with <code class="highlighter-rouge">name</code> as default field.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Menu definition</span> </div>
+                            <div>&lt;<span class="s1">menuitem</span> <span class="kr">id=</span>"hotel_manage_menu"<span class="kr"> name=</span>"Hotel"<span class="kr"> action=</span>"hotel_manage_action"<span class="kr"> parent=</span>""<span class="kr"> sequence=</span>"5" /&gt;
+</div>
+                            <div><span class="c1">// Action definition</span> </div>
+                            <div>&lt;<span class="s1">record</span><span class="kr"> id=</span>"hotel_manage_action" <span class="kr">model=</span>"ir.actions.act_window"&gt;
+        &lt;<span class="s1">field</span><span class="kr">  name=</span>"name"&gt;Hotel Management&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"res_model"&gt;hotel.manage&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"view_mode"&gt;tree,form&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"target"&gt;current&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"limit"&gt;200&lt;/<span class="s1">field</span>&gt;
+        &lt;<span class="s1">field</span><span class="kr"> name=</span>"help"<span class="kr"> type=</span>"html"&gt;
+            &lt;<span class="s1">p</span><span class="kr"> class=</span>"oe_view_nocontent_create"</span>&gt;
+                <span class="c1">// message to show if no content</span>
+            &lt;<span class="s1">/p</span>&gt;
+        &lt;<span class="s1">/field</span>&gt;
+    &lt;<span class="s1">/record</span>&gt;</div>
+                              <div><span class="c1">// Action also can be defined like this</span> </div>
+                              <div>&lt;<span class="s1">act_window</span> <span class="kr">id=</span>"hotel_manage_action" <span class="kr">name=</span>"Hotel Management" <span class="kr">res_model=</span>"hotel.manage" /&gt;</div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>After creating the views, add this file to the <code class="highlighter-rouge">__manifest__.py</code> in <code class="highlighter-rouge">data</code> with the relative path from module as route. Example <code class="highlighter-rouge">'data': ['views/hotel_view.xml']</code>.</p>
+                    <p>This will create menu called<code class="highlighter-rouge"> Hotel</code> in the top menu bar of Odoo, because we didn't add any <code class="highlighter-rouge">parent</code> id in the menu definition. If we want to make it under a certain menu we can add the id of that menu as parent.</p>
+
+                    <h2 id="module_deploy"><a name="deploy">Deploying Module</a></h2>
+                    <p>Final phase is to install this in Odoo, for that put the created module in the <code class="highlighter-rouge">addons path</code> that you defined in the config file. Then restart the server ,activate the developer mode and go to the apps menu. Update the app list then search for the module that you created and click install.You can see the new <code class="highlighter-rouge">Hotel</code> menu in Odoo. Congratulation..! you have successfully created a custom module.</p>
+
+                    <h2 id="module_extra"><a name="extra">Extra References</a></h2>
+                    <p>For those who like to go further, I would like to refer you the Odoo reference <a href="https://www.odoo.com/documentation/10.0/howtos/backend.html">docs</a>. And if you want to check out the XML schemas for the Odoo you can go <a href="https://github.com/odoo/odoo/blob/10.0/odoo/import_xml.rng">here</a> and <a href="https://github.com/odoo/odoo/blob/10.0/odoo/addons/base/rng/view.rng">here</a>.</p>
+
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

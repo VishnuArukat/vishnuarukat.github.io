@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Odoo Default Fields</title>
+    <meta name="description" content="Tutorial For Odoo Default fields in new api. Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, fields, relational fields, Tutorial, python, compute fields, vishnu arukat, Odoo9">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/odoo-default-fields.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="Odoo Default Fields">
+  <meta property="og:description" content="Tutorial For Odoo Default fields in new api. Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/odoo-default-fields.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/liberio.gif">
+  <meta property="og:image:type" content="image/gif">
+  <meta name="twitter:card" content="summary">
+    <meta content="image/gif" property="og:image:type" />
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/liberio.gif" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2017-11-23 00:00:00 +0100">
+                        <time datetime="2017-11-23T00:00:00+01:00" itemprop="datePublished">
+                            23 Nov 2017
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/odoo-default-fields.html">
+                            Guide To Odoo Default Fields
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <p>In this tutorial i will be explaining about the default field types that is supported by the Odoo. This will be based on the new api.</p>
+                    <p>Odoo fields can be classified into two different categories basic fields and relational fields. Along with fields we can pass some keyword arguments to define the field much more. Some kwargs are default for every field others are unique to particular field. Now in Odoo all fields are defined as part of the class. Each field represent a column of that model.</p>
+
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div> <span class="c1">// Basic definition of the field </span></div>
+                            <div><span class="kr">from openerp import models, fields</span> </div>
+                            <div><span class="kr">class Model(models.Model):</span></div>
+                            <div><span class="kr"> _name = 'model_name'</span></div>
+                            <div><span class="kr">  name = fields.Char(
+        string="Name",
+        compute="_compute_function",
+        store=True,
+        index=True,
+        readonly=True,
+        inverse="_inverse_function"
+        required=True,
+        translate=True,
+        help='help note',
+        company_dependent=True,
+        search='_search_function',
+        default="any_value",
+        groups='base.group_user',
+        states="draft",
+        copy=True
+    ) </span></div>
+                            <div> <span class="c1">// Simple definition of the field this will also work </span></div>
+                            <div><span class="kr">  name = fields.Char()</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Information about the kwargs can be found below. There are also field specific kwargs that i will explain later in this tutorial.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr"></span> <span class="c1">// kwargs definition</span> </div>
+                            <div><span class="kr">string="Name"</span> <span class="c1">// represent the field name, not mandatory as Odoo will take the field name as Capitalized.</span></div>
+                            <div><span class="kr">compute="_compute_function"</span> <span class="c1">// define the field as compute field</span></div>
+                            <div><span class="kr">store=True</span> <span class="c1">// if the field is computed it will store the value</span></div>
+                            <div><span class="kr">index=False</span> <span class="c1">// Tells Odoo to index for faster searches replaces the select kwarg</span></div>
+                            <div><span class="kr">readonly=True</span> <span class="c1">// Make the field readonly in view</span></div>
+                            <div><span class="kr">required=True</span> <span class="c1">// Making the field mandatory</span></div>
+                            <div><span class="kr">translate=True</span> <span class="c1">// enable the translation on the field</span></div>
+                            <div><span class="kr">help='help note'</span> <span class="c1">// Help note to display in field</span></div>
+                            <div><span class="kr">company_dependent=True</span> <span class="c1">// Transform field to ir.property</span></div>
+                            <div><span class="kr">search='_search_function'</span> <span class="c1">// Enables search on particular filed</span></div>
+                            <div><span class="kr">default="any_value"</span> <span class="c1">// For setting the default value for a field</span></div>
+                            <div><span class="kr">groups='base.group_user'</span> <span class="c1">// For setting the group for a field</span></div>
+                            <div><span class="kr">states="draft"</span> <span class="c1">// For applying the conditional kwargs based on state</span></div>
+                            <div><span class="kr">copy=True</span> <span class="c1">// Tell's Odoo whether the field value need to be duplicated</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>The basic fields in the Odoo are as follows</p>
+                    <ul>
+                        <li><a href="#char">Char</a></li>
+                        <li><a href="#text">Text</a></li>
+                        <li><a href="#selection">Selection</a></li>
+                        <li><a href="#html">Html</a></li>
+                        <li><a href="#binary">Binary</a></li>
+                        <li><a href="#boolean">Boolean</a></li>
+                        <li><a href="#date">Date</a></li>
+                        <li><a href="#datetime">Datetime</a></li>
+                        <li><a href="#monetary">Monetary</a></li>
+                        <li><a href="#compute">Compute</a></li>
+                        <li><a href="#related">Related</a></li>
+                        <li><a href="#reference">Reference</a></li>
+                    </ul>
+
+                    <h2 id="char_field"><a name="char">Char Fields</a></h2>
+                    <p>Like the name suggest this type of field is used to store character values. The syntax of the char field is given below </p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">char_field = fields.Char()</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">size=100</span> <span class="c1">// for defining the size of the data</span></div>
+                            <div><span class="kr">translate=False</span> <span class="c1">// enabling the translation</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="text_field"><a name="text">Text Fields</a></h2>
+                    <p>This is same as the Char fields.But Text fields are used for storing multi line string values.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">notes = fields.Text('Internal Notes')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">translate=False</span> <span class="c1">// enabling the translation</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="selection_field"><a name="selection">Selection Fields</a></h2>
+                    <p>This is Odoo equivalent of static drop down menu. Selection values consist of key value pair of tuples. Value can be either number or string. Selection fields can be used in workflow creation. selection field value can be defined dynamically using a function.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">state = fields.Selection([('draft', 'Not Available')], string="State")</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="kr">state = fields.Selection(selection='_select_function', string="State")</span> <span class="c1">// defining the values using a function</span></div>
+                            <div><span class="kr">state = fields.Selection(selection_add=[('available', 'Available')])</span> <span class="c1">// adding the new value to the selection field</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">selection=[('available', 'Available')]</span> <span class="c1">// a list of tuple or a callable name that take recordset as input</span></div>
+                            <div><span class="kr">size= 1</span> <span class="c1">//  is mandatory when using indexes that are integers, not strings</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="html_field"><a name="html">HTML Fields</a></h2>
+                    <p>This is same as the char field.but the string is stored in rich text in the html format.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">description = fields.Html('Description')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">sanitize=True</span> <span class="c1">// sanitize tag is for removing insecure tags</span></div>
+                            <div><span class="kr">strip_style=False</span> <span class="c1">//  strip_style is for removing the style elements.</span></div>
+                            <div><span class="kr">translate=False</span> <span class="c1">//  for translating the value</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="binary_field"><a name="binary">Binary Fields</a></h2>
+                    <p>This is used for storing the images or documents.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">cover = fields.Binary('Cover')</span> <span class="c1">// simple definition</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="boolean_field"><a name="boolean">Boolean Fields</a></h2>
+                    <p>stores true/false value in it</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">true = fields.Boolean('is it true ?')</span> <span class="c1">// simple definition</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="date_field"><a name="date">Date Fields</a></h2>
+                    <p>This is for storing the date.Odoo handles the date as a string but it is stored as date object in database.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">date = fields.Date()</span> <span class="c1">// simple definition</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="datetime_field"><a name="datetime">DateTime Fields</a></h2>
+                    <p>This is for storing the datetime value. This is in UTC format.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">date = fields.Datetime()</span> <span class="c1">// simple definition</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="datetime_extra">Helper Functions</h2>
+                    <p>There are some helper function provided by the date and datetime fields. Which can be used as below.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">from openerp import fields</span> <span class="c1"></span></div>
+                            <div> <span class="c1">Date Helper Functions</span></div>
+                            <div><span class="kr">fields.Date.today()</span> <span class="c1">// returns current system date string</span></div>
+                            <div><span class="kr">fields.Date.context_today(record)</span> <span class="c1">// returns the current day according to the timezone of the record or recordset</span></div>
+                            <div><span class="kr">fields.Date.from_string(string_value)</span> <span class="c1">// parses the date string into date object</span></div>
+                            <div><span class="kr">fields.Date.to_string(date_value)</span> <span class="c1">// represent the date object as a string value</span></div>
+                            <div> <span class="c1">Datetime Helper Functions</span></div>
+                            <div><span class="kr">fields.Datetime.now()</span> <span class="c1">// returns current system datetime as string suitable for default values</span></div>
+                            <div><span class="kr">fields.Datetime.context_timestamp(record,value)</span> <span class="c1">// converts a value into a timezone aware date. not suitable for default values</span></div>
+                            <div><span class="kr">fields.Datetime.from_string(string_value)</span> <span class="c1">// parses the datetime string into date object</span></div>
+                            <div><span class="kr">fields.Datetime.to_string(date_value)</span> <span class="c1">// represent the datetime object as a string value</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="monetary_extra"><a name="monetary">Monetary Fields</a></h2>
+                    <p>This is for storing the amount in a specific currency. The precision of the monetary fields are taken from the res.currency model,usually there will be a second field to specify which currency to be used.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">price = fields.Monetary('Price' )</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">currency_id = fields.Many2one('res.currency', "Currency")</span> <span class="c1">// for using in currency field</span></div>
+                            <div><span class="kr">currency_field=currency_id</span> <span class="c1">//  This is an optional parameter</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="compute_extra"><a name="compute">Compute Fields</a></h2>
+                    <p>In the new api compute fields replaces the <code class="highlighter-rouge">fields.function</code>. It uses <code class="highlighter-rouge">compute</code> kwarg for converting any normal fields to compute fields. The compute keyword argument holds the function to executed for calculating the value of the field. By default these are non editable and non searchable and also non writable. But you can use the specific kwargs defined below for overruling that. Computed values are calculated at runtime and stored in the cache so that it is not needed to recalculate it again. we can use special decorator <code class="highlighter-rouge">@api.depends</code> for specifying the fields related to the compute field. It is always wise to add a default value for the compute fields.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">count = fields.Float(string="Count", compute='_compute_count')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">inverse='_inverse_count'</span> <span class="c1">// this is for changing the fields that are related to the computed field also making  the field editable</span></div>
+                            <div><span class="kr">search='_search_count'</span> <span class="c1">//  enabling the search in compute field</span></div>
+                            <div><span class="kr">store=False</span> <span class="c1">//  for storing the value of computed fields</span></div>
+                            <div><span class="kr">compute_sudo=False</span> <span class="c1">//  compute the fields as super user</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>There is also a <code class="highlighter-rouge">multi</code> parameter in the field function definition it's related to use the same method to return the value of many function fields. It's only used in the old api and not needed in the new api. It's a matter of performance to call the function only one time for all the function fields with the same multi value and when used the function return value it's different to be able to return all the values of the fields using a dict for every id in the list.</p>
+
+                    <h2 id="related_extra"><a name="related">Related Fields</a></h2>
+                    <p>Related fields in the odoo is noted by the related kwarg. We can convert any field in to related fields. It will calculate the field value based on a <code class="highlighter-rouge">Many2one</code> field. The <code class="highlighter-rouge">related</code> kwarg replaces the <code class="highlighter-rouge">fields.related</code> field in the old api.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr"> user_city = fields.Char('User City', related='user_id.city')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">related_sudo=False</span> <span class="c1">// compute the fields as super user</span></div>
+                            <div><span class="kr">store=True</span> <span class="c1">// storing the value</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="reference_extra"><a name="reference">Reference Fields</a></h2>
+                    <p>Store an arbitrary reference to a model and a row</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">ref_id = fields.Reference(selection='_referencable_models')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">selection='_referencable_models'</span> <span class="c1">// returns a list of tuple or a callable name that take record set as input</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="relational">Relational fields</h2>
+                    <p>Odoo has three major relational fields in it which are following</p>
+                    <ul>
+                        <li><a href="#many2one">Many2one</a></li>
+                        <li><a href="#one2many">One2many</a></li>
+                        <li><a href="#many2many">Many2many</a></li>
+                    </ul>
+                    <h2 id="many2one_field"><a name="many2one">Many2one Fields</a></h2>
+                    <p>This represents a many to one relation to a model which is same as drop down in html and which can have optional parameters such as ondelete,context,domain etc. in the db level it will store the id of the referencing model and also this will create a db constraint as we mentioned below.By default no db index is created but this can be done using the index =True.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr"> user_id = fields.Many2one('res.users',string="User",</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">comodel_name='res.users'</span> <span class="c1">// name of the opposite model</span></div>
+                            <div><span class="kr">ondelete = 'set null'</span> <span class="c1">// on delete constraints for that field</span></div>
+                            <div><span class="kr">domain=[]</span> <span class="c1">// setting up domain for the Many2one</span></div>
+                            <div><span class="kr">context={}</span> <span class="c1">// passing the context</span></div>
+                            <div><span class="kr">delegate=True</span> <span class="c1">// for accessing the fields of the targeted models in the current model same as _inherits</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="one2many_field"><a name="one2many">One2many Fields</a></h2>
+                    <p>One2many as the name refers, it is a relation to a model,just like a tree and in that we have to specify the model and the fields that we want to display in the one2many.These have no actual representation in the db. Adding a One2many to a model we need to have a <code class="highlighter-rouge">Many2one</code> relation in the targeted model and have to specify the many2one field in the one2many field. These are non as comodel_name and inverse_name in the Odoo level but the name is not necessary the position is enough.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">line_ids = fields.One2many(comodel_name='res.users', inverse_name='line_id')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">comodel_name='res.users'</span> <span class="c1">// name of the opposite model</span></div>
+                            <div><span class="kr">inverse_name='line_id'</span> <span class="c1">//  related field in the opposite model</span></div>
+                            <div><span class="kr">limit=100</span> <span class="c1">//  set an optional limit on the set of records</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="many2many_field"><a name="many2many">Many2many Fields</a></h2>
+                    <p>This for adding multiple records of another model to the current model. It will not add any new columns to the db instead of that it will create a new table with the ids of the two table like they are linked to each other.The table name is created by Odoo automatically by combining the two table name and adding the suffix _rel this can be overwrite by the <code class="highlighter-rouge">relation</code> kwarg as it is more secure, if the corresponding table names are large then the resulting table name will exceed the Postgres limit of 63 character. We can use the predefined widgets in Odoo such as many2many_tags, many2many etc. to alter the way it is displayed.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">user_ids = fields.Many2many('res.users', string='Users')</span> <span class="c1">// simple definition</span></div>
+                            <div><span class="c1">// Specific kwargs</span></div>
+                            <div><span class="kr">comodel_name='res.users'</span> <span class="c1">// name of the opposite model</span></div>
+                            <div><span class="kr">relation='table_name'</span> <span class="c1">//  name of the table</span></div>
+                            <div><span class="kr">column1='col_name'</span> <span class="c1">// this is the field of the many2one field of the relational table which is linking to this model</span></div>
+                            <div><span class="kr">column2='col_name'</span> <span class="c1">// this is the many2one field  in the relational table which is linking to comodel</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>These are the default fields in Odoo. But we can create and customize any new fields as Odoo is open source and it's code structure is very simple to understand.</p>
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

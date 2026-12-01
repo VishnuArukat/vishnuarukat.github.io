@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Install Odoo 10 In Ubuntu 16.04 LTS</title>
+    <meta name="description" content="How to install Odoo 10 in Ubuntu 16.04 LTS. Get in touch vishnuaa007@gmail.com">
+    <meta name="keywords" content="Odoo, openerp, install, Ubuntu16.04, Tutorial, python, vishnu arukat, Odoo10">
+    <meta name="author" content="Vishnu Arukat">
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+  <link rel="canonical" href="https://vishnuarukat.github.io/articles/install-odoo10-ubuntu16.04.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vishnu Arukat">
+  <meta property="og:title" content="Install Odoo 10 In Ubuntu 16.04 LTS">
+  <meta property="og:description" content="How to install Odoo 10 in Ubuntu 16.04 LTS. Get in touch vishnuaa007@gmail.com">
+  <meta property="og:url" content="https://vishnuarukat.github.io/articles/install-odoo10-ubuntu16.04.html">
+  <meta property="og:image" content="https://vishnuarukat.github.io/img/blog_img/ubuntu.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/main.css">
+
+    <!-- fav icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../img/favicons/manifest.json">
+    <link rel="mask-icon" href="../img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="../img/favicons/favicon.ico">
+    <meta name="msapplication-config" content="../img/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body js-component="page" style="touch-action: pan-y; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);" class="loaded">
+<aside class="menu" js-component="menu">
+    <nav class="menu__nav nav">
+        <ul class="nav__list nav__list--primary">
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/" title="">
+                    Home
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/about.html" title="">
+                    About
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link nav__list__link--active" href="https://vishnuarukat.github.io/blog.html" title="">
+                    Blog
+                </a>
+            </li>
+            <li class="nav__list__item" js-menu-item="">
+                <a class="nav__list__link" href="https://vishnuarukat.github.io/projects.html" title="">
+                    Projects
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+</aside>
+<div class="page">
+    <div class="header-container">
+        <header class="header" js-component="header" js-args="{ offset: &#39;200&#39;}" style="">
+            <div class="logo">
+                <div class="logo__portrait" title="Vishnu Arukat | Software Developer | Kochi, India">
+                    <a href="https://vishnuarukat.github.io" class="logo__portrait__link">
+                        <img class="logo__portrait__image" src="../img/me.jpg" alt="Vishnu Arukat Portrait">
+                    </a>
+                </div>
+                <div class="logo__text">
+                    <address class="logo__title author">
+                        <a class="logo__title__link" href="https://vishnuarukat.github.io" rel="author">
+                            Vishnu Arukat
+                        </a>
+                    </address>
+                    <h2 class="logo__subtitle">Software Developer</h2>
+                </div>
+                <!--Support Kerala-->
+                <div class="logo__text support_kerala">
+                    <a href="https://donation.cmdrf.kerala.gov.in/" target="_blank" class="button_kerala">
+                        <img class="kerala_img" src="../img/blog_img/kerala.png"/>
+                        <span class="kerala_span">#StandWithKerala</span>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-trigger " title="Toggle the sidebar navigation menu" js-component="menuTrigger">
+                <button class="menu-trigger__button" type="button" name="menu-trigger" js-menu-trigger="">
+                    <img class="menu-trigger__icon menu-trigger__icon--open" src="../img/menu-icon.svg" alt="Open Menu">
+                    <img class="menu-trigger__icon menu-trigger__icon--close" src="../img/close.svg" alt="Close Menu">
+                </button>
+            </div>
+        </header>
+    </div>
+
+    <div class="content-container container">
+        <div class="column">
+            <article class="content" itemscope="" itemtype="http://schema.org/BlogPosting">
+                <figure class="content__image ">
+                    <img class="content__image__img" src="../img/blog_img/ubuntu.png" alt="">
+                </figure>
+
+                <header class="content__header ">
+                    <p class="content__date" title="2017-11-05 00:00:00 +0100">
+                        <time datetime="2017-11-05T00:00:00+01:00" itemprop="datePublished">
+                            5 Nov 2017
+                        </time> —
+                    </p>
+
+                    <h1 class="content__title" itemprop="name headline">
+                        <a href="https://vishnuarukat.github.io/articles/install-odoo10-ubuntu16.04.html">
+                            Install Odoo 10 In Ubuntu 16.04 LTS
+                        </a>
+                    </h1>
+                </header>
+
+                <section class="content__section" itemprop="articleBody">
+                    <p>Odoo is an all-in-one management software that offers a range of business applications that form a complete suite of enterprise management applications targeting companies of all sizes. Odoo is an all-in-one business software including CRM, Website/e-Commerce, billing, accounting, manufacturing, warehouse- and project management, and inventory. </p>
+                    <p>For installing Odoo in Ubuntu 16.04 LTS, we need following requirements.</p>
+
+                    <ul>
+                        <li>Ubuntu 16.04 LTS</li>
+                        <li>Python 2.7</li>
+                        <li>PostgreSQL</li>
+                        <li>Git</li>
+                    </ul>
+                    <p>You can download the Ubuntu server from there official <a href="https://www.ubuntu.com/download/alternative-downloads">page</a>.Then install it with the additional tools you needed like openssh-server(used for ssh access)</p>
+                    <h2 id="server_setup">Setting Up Server</h2>
+                    <p>We have to make the server more secure before we install anything like enabling the firewall in the ubuntu server.We can use UFW firewall for this purpose.</p>
+
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="kr">ufw status</span> <span class="c1">// checking the status of the ufw</span> </div>
+                            <div><span class="kr">sudo ufw allow ssh</span> <span class="c1">// allowing the ssh</span>  </div>
+                            <div><span class="kr">sudo ufw allow 8069/tcp</span> <span class="c1">// adding rule allowing incoming connection to 8069/tcp</span>   </div>
+                            <div><span class="kr">sudo ufw enable</span> <span class="c1">// last enable the ufw</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="inst_python">Installing Python and PostgreSQL</h2>
+                    <p>Ubuntu 16.04 comes with python 3.x as default but for odoo 10 we need Python 2.x. Following are the steps needed for configuring python.It is better to use a ssh client like <a href="http://www.putty.org/"> PuTTY</a> for further configuration.</p>
+
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Installation using source -Python</span></div>
+                            <div><span class="kr">sudo apt-get install build-essential checkinstall git</span> <span class="c1">// utility programs like make and c compiler git</span> </div>
+                            <div><span class="kr">sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev</span> <span class="c1">// lib files</span> </div>
+                            <div><span class="kr">wget https://www.python.org/ftp/python/$version/Python-$version.tgz</span> <span class="c1">// replace version</span></div>
+                            <div><span class="kr">tar -xvf Python-$version.tgz</span> <span class="c1">// extarct </span></div>
+                            <div><span class="kr">./configure</span> <span class="c1">// after cd into exracted folder </span></div>
+                            <div><span class="kr">make</span> <span class="c1">// create a make file </span></div>
+                            <div><span class="kr">sudo checkinstall</span> <span class="c1">// installing the python </span></div>
+                            <div><span class="kr">sudo apt-get install python-pip</span> <span class="c1">// installing pip </span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Installing and Configuring PostgreSQL</span></div>
+                            <div><span class="kr">sudo apt-get install postgresql</span> <span class="c1">// install using package manager</span> </div>
+                            <div><span class="kr">sudo su - postgres</span> <span class="c1">// switch to postgres user</span> </div>
+                            <div><span class="kr">createuser odoo -U postgres -dRSP</span> <span class="c1">// creating a new non super user. For flag info use createuser --help</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="clone_odoo">Cloning Odoo and configuration</h2>
+                    <p>To install Odoo we can use the git repository of the Odoo 10 community version. Using a version control application like git. will let us stay up to date with the latest changes.We will be cloning it to the <code class="highlighter-rouge">/opt/odoo</code> directory. And will configure the Odoo run parameters also. After cloning Odoo we may need additional python packages to run Odoo properly, which are located in the paths  <code class="highlighter-rouge">/opt/odoo/doc/requirements.txt</code> and <code class="highlighter-rouge">/opt/odoo/requirements.txt</code> </p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Cloning Odoo 10</span></div>
+                            <div><span class="kr">sudo git clone https://www.github.com/odoo/odoo --depth 1 --branch 10.0 --single-branch /opt/odoo</span> <span class="c1">// cloning the odoo 10</span> </div>
+                            <div><span class="kr">sudo pip install -r /opt/odoo/doc/requirements.txt</span> <span class="c1">// installing dependencies</span></div>
+                            <div><span class="kr">sudo pip install -r /opt/odoo/requirements.txt</span> <span class="c1">//installing dependencies</span> </div>
+                            <div><span class="kr">sudo cp /opt/odoo/debian/odoo.conf /etc/odoo.conf</span> <span class="c1">//copy the conf file to /etc</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Simple configuration of the Odoo config file is as shown below. For getting the full list of config parameters, we can use the help flag with odoo-bin (odoo10) like </p>
+                    <p><code class="highlighter-rouge">odoo-bin --save --config odoo.cfg --stop-after-init</code> will save all the flags that we can use with Odoo to a file. If no configuration is supplied odoo will use its default parameters to run the application.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Odoo Configuration Parameters</span></div>
+                            <div><span class="kr">admin_passwd = admin</span> <span class="c1">// admin password for database operation</span> </div>
+                            <div><span class="kr">db_host = False</span> <span class="c1">// for connecting to different database server</span></div>
+                            <div><span class="kr">db_port = False</span> <span class="c1">//for specifying the db port default is 5432</span> </div>
+                            <div><span class="kr">db_user = odoo</span> <span class="c1">// database user</span> </div>
+                            <div><span class="kr">db_password = FALSE</span> <span class="c1">// database user password</span> </div>
+                            <div><span class="kr">addons_path = /opt/odoo/addons</span> <span class="c1">// comma separated relative paths</span> </div>
+                            <div><span class="kr">logfile = /var/log/odoo/odoo-server.log</span> <span class="c1">// adding the log file path</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+
+                    <h2 id="sys_user">Setting Up New System User </h2>
+                    <p>Creating a new system user for handling the Odoo process because it is safe to run Odoo as non superuser.We will be installing the odoo in the <code class="highlighter-rouge">/opt/odoo</code> directory. You can install it in a different directory if you want. and make that directory as the home directory of the new user with group odoo. We will also create a log directory in the <code class="highlighter-rouge">/var/log/odoo</code></p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Setting Up System User</span></div>
+                            <div><span class="kr">sudo adduser --system --home=/opt/odoo --group odoo</span> <span class="c1">// creating a new user</span> </div>
+                            <div><span class="kr">sudo su - postgres</span> <span class="c1">// switch to postgres user</span> </div>
+                            <div><span class="kr">createuser odoo -U postgres -dRSP</span> <span class="c1">// creating a new non super user. For flag info use createuser --help</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Changing the ownership of the Odoo directories to the newly created user.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                            <div><span class="c1">// Setting up permissions</span></div>
+                            <div><span class="kr">sudo chown -R odoo: /opt/odoo/</span> <span class="c1">// changing to odoo user</span> </div>
+                            <div><span class="kr">sudo chown odoo:root /var/log/odoo</span> <span class="c1">// changing to odoo user</span> </div>
+                            <div><span class="kr">sudo chown odoo: /etc/odoo.conf</span> <span class="c1">// changing to odoo user</span> </div>
+                            <div><span class="kr">sudo chmod 640 /etc/odoo.conf</span> <span class="c1">// adding permissions</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="external_depe">Installing Extra Dependencies</h2>
+                    <p>For Odoo to run smoothly we need some extra application like nodejs for less css and wkhtmltopdf for pdf rendering.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                                <div><div><span class="c1">// Setting up node js</span></div></div>
+                                <div><span class="kr">sudo apt-get install nodejs</span> <span class="c1">// installing node js</span> </div>
+                                <div><span class="kr">sudo apt-get install npm</span> <span class="c1">// installing node package manager</span> </div>
+                                <div><span class="kr">sudo npm install -g less</span> <span class="c1">// installing less</span> </div>
+                                <div><span class="kr">sudo npm install -g less-plugin-clean-css</span> <span class="c1">// installing less</span> </div>
+
+                            </code>
+                        </pre>
+                    </figure>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                                <div><div><span class="c1">// Setting up wkhtmltopdf (as in odoo docs only use version 0.12.1)</span></div></div>
+                                <div><span class="kr">sudo wget https://downloads.wkhtmltopdf.org/0.12/0.12.1/wkhtmltox-0.12.1_linux-trusty-amd64.deb </span></div>
+                                <div><span class="kr">sudo dpkg -i wkhtmltox-0.12.1_linux-trusty-amd64.deb</span> <span class="c1">// installing with dpkg</span> </div>
+                                <div><span class="kr">sudo cp /usr/local/bin/wkhtmltopdf /usr/bin</span> <span class="c1">// moving the binary files</span> </div>
+                                <div><span class="kr">sudo cp /usr/local/bin/wkhtmltoimage /usr/bin</span> <span class="c1">// moving the binary files</span> </div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <h2 id="create_service">Creating A Service For Odoo</h2>
+                    <p>To execute odoo as a service so it can be controlled easily, we have to create a service in <code class="highlighter-rouge">systemd</code> as follows. Create a new file at <code class="highlighter-rouge">/lib/systemd/system/odoo-server.service</code>.Edit the file and add following.</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.2rem !important;">
+                            <code>
+                                <div><span class="kr">[Unit]</span></div>
+                                <div><span class="kr">Description=Odoo</span></div>
+                                <div><span class="kr">[Service]</span></div>
+                                <div><span class="kr">Type=simple</span></div>
+                                <div><span class="kr">User=odoo</span></div>
+                                <div><span class="kr">Group=odoo</span></div>
+                                <div><span class="kr">ExecStart=/opt/odoo/odoo-bin --config=/etc/odoo.conf</span></div>
+                                <div><span class="kr">WorkingDirectory=/opt/odoo/</span></div>
+                                <div><span class="kr">[Install]</span></div>
+                                <div><span class="kr">WantedBy=multi-user.target</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>For staring the service and checking the status</p>
+                    <figure class="highlight pre_code">
+                        <pre style="line-height: 1.5rem !important;">
+                            <code>
+                                <div><span class="kr">sudo systemctl start odoo-server</span> <span class="c1">// running the service</span></div>
+                                <div><span class="kr">sudo systemctl status odoo-server</span> <span class="c1">// checking the status</span></div>
+                            </code>
+                        </pre>
+                    </figure>
+                    <p>Once all these done we can check the fully running Odoo in the server ip <code class="highlighter-rouge">http://[your_domain_or_IP_address]/:8069</code>.Here the 8069 is the default xmlrpc port.</p>
+                </section>
+            </article>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="column">
+            <footer class="footer">
+                <h3 class="footer__title">Vishnu Arukat</h3>
+                <p class="footer__blurb">I'm a web &amp; software developer, primarily working with Python and Odoo, living in Kochi, India.</p>
+                </p>
+                <ul class="icons-list">
+                    <li class="icons-list__item">
+                        <a href="mailto:vishnuaa007@gmail.com" rel="nofollow noopener" target="_blank" title="Send me an email">
+                            <i class="fa fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://github.com/VishnuArukat" rel="nofollow noopener" target="_blank" title="Look through my Github profile">
+                            <i class="fa fa-github" aria-hidden="true"></i> Github
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://twitter.com/vishnu_arukat" rel="nofollow noopener" target="_blank" title="Tweet me!">
+                            <i class="fa fa-twitter" aria-hidden="true"></i> Twitter
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://www.linkedin.com/in/vishnuarukat" rel="nofollow noopener" target="_blank" title="See my LinkedIn profile">
+                            <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://stackoverflow.com/users/6877162/vishnu-arukat" rel="nofollow noopener" target="_blank" title="See my StackOverflow profile">
+                            <i class="fa fa-stack-overflow" aria-hidden="true"></i> Stack Overflow
+                        </a>
+                    </li>
+                    <li class="icons-list__item">
+                        <a href="https://codepen.io/VishnuArukat" rel="nofollow noopener" target="_blank" title="Visit my Codepen profile">
+                            <i class="fa fa-codepen" aria-hidden="true"></i> Codepen
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!--Adding disqus comments-->
+
+                <div id="disqus_thread"></div>
+                <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments .</a></noscript>
+
+                <p class="footer__copyright">
+                    © Vishnu Arukat — made with <a href="https://en.wikipedia.org/wiki/HTML" rel="nofollow noopener" target="_blank">HTML</a> <i class="fa fa-heartbeat" aria-hidden="true"></i>
+                </p>
+
+            </footer>
+        </div>
+    </div>
+
+    <div class="elevator elevator--visible" js-component="elevator" js-args="{ offset: 500 }">
+        <i class="elevator__icon fa fa-angle-up" aria-hidden="true"></i>
+    </div>
+</div>
+<script src="../js/jquery.min.js"></script>
+<script src="../js/hammer.min.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>
